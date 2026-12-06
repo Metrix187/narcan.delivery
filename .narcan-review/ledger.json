@@ -3,10 +3,10 @@
   "states": {
     "AK": {
       "state": "Alaska",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "verified",
-      "note": "ANTHC vending machines and iknowmine mail program both confirmed alive (last month's link-rot flags were transient); Project HOPE standing order confirmed",
-      "reviews": 3,
+      "note": "Project HOPE, ANTHC vending (Juneau, Seward, Unalaska now), iknowmine needs online training first",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-11",
@@ -22,15 +22,20 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "ANTHC vending machines and iknowmine mail program both confirmed alive (last month's link-rot flags were transient); Project HOPE standing order confirmed"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "Project HOPE, ANTHC vending (Juneau, Seward, Unalaska now), iknowmine needs online training first"
         }
       ]
     },
     "AL": {
       "state": "Alabama",
-      "last_reviewed": "2026-09-12",
-      "last_outcome": "verified",
-      "note": "Good Samaritan scope, standing order, Elmore/Montgomery kiosks, and Jefferson County program all confirmed current",
-      "reviews": 3,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "flagged",
+      "note": "all programs alive; 334-293-6400 is a press-release contact for Montgomery CHD, not a program line, kept but unconfirmed",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-11",
@@ -46,15 +51,20 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "Good Samaritan scope, standing order, Elmore/Montgomery kiosks, and Jefferson County program all confirmed current"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "flagged",
+          "note": "all programs alive; 334-293-6400 is a press-release contact for Montgomery CHD, not a program line, kept but unconfirmed"
         }
       ]
     },
     "AR": {
       "state": "Arkansas",
-      "last_reviewed": "2026-09-12",
-      "last_outcome": "changed",
-      "note": "Mail program pointed at NEXT Distro's generic homepage instead of the actual Arkansas page (which names Northwest Arkansas Harm Reduction as the real fulfillment partner) -- fixed",
-      "reviews": 3,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "verified",
+      "note": "ARORP/ReviveAR, NWAHR mail via NEXT alive; standing order PDF unreadable",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-11",
@@ -70,15 +80,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Mail program pointed at NEXT Distro's generic homepage instead of the actual Arkansas page (which names Northwest Arkansas Harm Reduction as the real fulfillment partner) -- fixed"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "ARORP/ReviveAR, NWAHR mail via NEXT alive; standing order PDF unreadable"
         }
       ]
     },
     "AZ": {
       "state": "Arizona",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "verified",
-      "note": "SPW mail program, 7-county outreach, DHS, and SODAz pharmacy locator all confirmed current",
-      "reviews": 3,
+      "note": "SPW mail, AHCCCS, 13-3423 ok; HB 2347 (2026) duty-to-assist bill status unconfirmed",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-11",
@@ -94,15 +109,20 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "SPW mail program, 7-county outreach, DHS, and SODAz pharmacy locator all confirmed current"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "SPW mail, AHCCCS, 13-3423 ok; HB 2347 (2026) duty-to-assist bill status unconfirmed"
         }
       ]
     },
     "CA": {
       "state": "California",
-      "last_reviewed": "2026-09-12",
-      "last_outcome": "verified",
-      "note": "Santa Barbara coalition site confirmed alive (link-rot flag was transient), CalRx 9/twin-pack confirmed against the official calrx.ca.gov page, SF mail exclusion confirmed",
-      "reviews": 3,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "changed",
+      "note": "CalRx store is 17.50 + shipping (CDPH page still says 19); fixed 3 spots",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-11",
@@ -118,6 +138,11 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "Santa Barbara coalition site confirmed alive (link-rot flag was transient), CalRx 9/twin-pack confirmed against the official calrx.ca.gov page, SF mail exclusion confirmed"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "CalRx store is 17.50 + shipping (CDPH page still says 19); fixed 3 spots"
         }
       ]
     },
@@ -771,10 +796,10 @@
     },
     "NV": {
       "state": "Nevada",
-      "last_reviewed": "2026-09-08",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "verified",
-      "note": "Trac-B alive, phone/address match, NEXT NV live, standing order + NRS 453C current",
-      "reviews": 2,
+      "note": "Trac-B + NEXT/nvchoice alive; vending machine status not freshly confirmed",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -785,15 +810,20 @@
           "date": "2026-09-08",
           "outcome": "verified",
           "note": "Trac-B alive, phone/address match, NEXT NV live, standing order + NRS 453C current"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "Trac-B + NEXT/nvchoice alive; vending machine status not freshly confirmed"
         }
       ]
     },
     "NY": {
       "state": "New York",
-      "last_reviewed": "2026-09-08",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "verified",
-      "note": "N-CAP still $40 no enrollment incl OTC, pharmacy standing order live, nyoverdose.org up",
-      "reviews": 2,
+      "note": "NEXT/NYC DOH mail alive, N-CAP, nyoverdose ok; health.ny.gov 403 bot wall",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -804,15 +834,20 @@
           "date": "2026-09-08",
           "outcome": "verified",
           "note": "N-CAP still $40 no enrollment incl OTC, pharmacy standing order live, nyoverdose.org up"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "NEXT/NYC DOH mail alive, N-CAP, nyoverdose ok; health.ny.gov 403 bot wall"
         }
       ]
     },
     "OH": {
       "state": "Ohio",
-      "last_reviewed": "2026-09-08",
-      "last_outcome": "changed",
-      "note": "added Harm Reduction Ohio mail (nextdistro.org/hro); legal status corrected to pharmacy protocol (ORC 4729.44) not standing order; GS scope now names the 2-use cap + 30-day referral; es/ Project DAWN counts refreshed 310/73 -> 150+/83",
-      "reviews": 3,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "verified",
+      "note": "ODH Project DAWN + call-no-matter-what fine in Chrome (curl 404s are the bot wall); HRO+NEXT listed twice but same service",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -828,15 +863,20 @@
           "date": "2026-09-08",
           "outcome": "changed",
           "note": "added Harm Reduction Ohio mail (nextdistro.org/hro); legal status corrected to pharmacy protocol (ORC 4729.44) not standing order; GS scope now names the 2-use cap + 30-day referral; es/ Project DAWN counts refreshed 310/73 -> 150+/83"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "ODH Project DAWN + call-no-matter-what fine in Chrome (curl 404s are the bot wall); HRO+NEXT listed twice but same service"
         }
       ]
     },
     "OK": {
       "state": "Oklahoma",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "Vending machines confirmed still gone (state program ended late 2024, some community-run ones remain); fentanyl test strips no longer mailed via OK I'm Ready, updated copy",
-      "reviews": 2,
+      "note": "OK I'm Ready mailout delayed, no restart date (live page): caveat in how/barriers/services, ES too",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -847,15 +887,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Vending machines confirmed still gone (state program ended late 2024, some community-run ones remain); fentanyl test strips no longer mailed via OK I'm Ready, updated copy"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "OK I'm Ready mailout delayed, no restart date (live page): caveat in how/barriers/services, ES too"
         }
       ]
     },
     "OR": {
       "state": "Oregon",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "Renamed mail program to NEXT Distro / Project RED per confirmed partnership; all other fields verified current",
-      "reviews": 2,
+      "note": "added Just in Case Oregon (OHA free mail, launched 9/2026); Save Lives Oregon is orgs-only; ES too",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -866,15 +911,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Renamed mail program to NEXT Distro / Project RED per confirmed partnership; all other fields verified current"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "added Just in Case Oregon (OHA free mail, launched 9/2026); Save Lives Oregon is orgs-only; ES too"
         }
       ]
     },
     "PA": {
       "state": "Pennsylvania",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "verified",
-      "note": "Act 139 Good Samaritan scope, standing order, Medicaid, and PPP/NEXT Distro mail program all confirmed accurate; added PPP phone number",
-      "reviews": 2,
+      "note": "PPP mail + DDAP page + 412 number ok; HB 1944/1945 GS bills pending, not law",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -885,15 +935,20 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "Act 139 Good Samaritan scope, standing order, Medicaid, and PPP/NEXT Distro mail program all confirmed accurate; added PPP phone number"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "PPP mail + DDAP page + 412 number ok; HB 1944/1945 GS bills pending, not law"
         }
       ]
     },
     "RI": {
       "state": "Rhode Island",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "Drop-in center program was misattributed to Prevent Overdose RI (an info hub with no phone) -- corrected to Project Weber/RENEW, the org that actually runs the drop-in centers at that phone number",
-      "reviews": 2,
+      "note": "added Prevent Overdose RI free mail form; 2025 S926 bail/probation GS expansion unverified but scope still apt",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -904,15 +959,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Drop-in center program was misattributed to Prevent Overdose RI (an info hub with no phone) -- corrected to Project Weber/RENEW, the org that actually runs the drop-in centers at that phone number"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "added Prevent Overdose RI free mail form; 2025 S926 bail/probation GS expansion unverified but scope still apt"
         }
       ]
     },
     "SC": {
       "state": "South Carolina",
-      "last_reviewed": "2026-09-12",
-      "last_outcome": "changed",
-      "note": "DAODAS merged into BHDD (Dept of Behavioral Health and Developmental Disabilities); old daodas.sc.gov URL now redirects, updated org name/URL and sources entry",
-      "reviews": 2,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "verified",
+      "note": "BHDD + DPH + NEXT ok",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -923,15 +983,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "DAODAS merged into BHDD (Dept of Behavioral Health and Developmental Disabilities); old daodas.sc.gov URL now redirects, updated org name/URL and sources entry"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "BHDD + DPH + NEXT ok"
         }
       ]
     },
     "SD": {
       "state": "South Dakota",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "Emily's Hope PORT now covers 9 counties not 8; added SD Opioid Resource Hotline to quick-access guidance",
-      "reviews": 2,
+      "note": "HB 1183 (SL 2026 ch 146) amended 34-20A-111: victim covered whoever calls, evidence-from-the-call limit; scope rewritten from statute, ES too",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-18",
@@ -942,15 +1007,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Emily's Hope PORT now covers 9 counties not 8; added SD Opioid Resource Hotline to quick-access guidance"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "HB 1183 (SL 2026 ch 146) amended 34-20A-111: victim covered whoever calls, evidence-from-the-call limit; scope rewritten from statute, ES too"
         }
       ]
     },
     "TN": {
       "state": "Tennessee",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "tennesseeharmreduction.com is dead (account suspended) -- swapped for Hellbender Harm Reduction, NEXT Distro's actual TN fulfillment partner; removed stale 7/31/26 mail-pause note (mail is running); tightened TennCare copay detail",
-      "reviews": 2,
+      "note": "dropped stale 'mail running again' wording; TennCare 5 dollar copay unverified",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -961,15 +1031,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "tennesseeharmreduction.com is dead (account suspended) -- swapped for Hellbender Harm Reduction, NEXT Distro's actual TN fulfillment partner; removed stale 7/31/26 mail-pause note (mail is running); tightened TennCare copay detail"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "dropped stale 'mail running again' wording; TennCare 5 dollar copay unverified"
         }
       ]
     },
     "TX": {
       "state": "Texas",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "verified",
-      "note": "Naloxone Texas, TTOR, and the 18-month Good Samaritan nuance all confirmed current",
-      "reviews": 2,
+      "note": "Naloxone Texas, txopioidresponse, NEXT ok; no GS amendment",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -980,15 +1055,20 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "Naloxone Texas, TTOR, and the 18-month Good Samaritan nuance all confirmed current"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "Naloxone Texas, txopioidresponse, NEXT ok; no GS amendment"
         }
       ]
     },
     "UT": {
       "state": "Utah",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "verified",
-      "note": "Stop the Opidemic, UtahNaloxone.org, NEXT Distro, and the affirmative-defense Good Samaritan scope all confirmed current",
-      "reviews": 2,
+      "note": "utahnaloxone, opidemic ok; HB 295 overdose-defense bill died 3/6/26 (read status myself); SB 87 is expired-naloxone immunity only",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -999,15 +1079,20 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "Stop the Opidemic, UtahNaloxone.org, NEXT Distro, and the affirmative-defense Good Samaritan scope all confirmed current"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "utahnaloxone, opidemic ok; HB 295 overdose-defense bill died 3/6/26 (read status myself); SB 87 is expired-naloxone immunity only"
         }
       ]
     },
     "VA": {
       "state": "Virginia",
-      "last_reviewed": "2026-09-12",
-      "last_outcome": "changed",
-      "note": "Added LENOWISCO's actual page + a new program (Virginia Harm Reduction Coalition / carrynaloxone.org, new 2026 vending boxes in Roanoke/Martinsville/Henry County); renamed mail program to note Chris Atwood Foundation partnership",
-      "reviews": 2,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "verified",
+      "note": "VHRC 540-541-2022 confirmed on therc.vdh page in Chrome; standing order reissued 1/20/26, same mechanism",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -1018,15 +1103,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Added LENOWISCO's actual page + a new program (Virginia Harm Reduction Coalition / carrynaloxone.org, new 2026 vending boxes in Roanoke/Martinsville/Henry County); renamed mail program to note Chris Atwood Foundation partnership"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "VHRC 540-541-2022 confirmed on therc.vdh page in Chrome; standing order reissued 1/20/26, same mechanism"
         }
       ]
     },
     "VT": {
       "state": "Vermont",
-      "last_reviewed": "2026-09-12",
-      "last_outcome": "changed",
-      "note": "Added VADIC's no-training-needed mail kit (vthelplink.org) alongside UVM CFRP -- VDH's own page now leads with VADIC",
-      "reviews": 2,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "verified",
+      "note": "VADIC + UVM CFRP alive; 4254 unchanged; standing order runs through 8/2027",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -1037,15 +1127,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Added VADIC's no-training-needed mail kit (vthelplink.org) alongside UVM CFRP -- VDH's own page now leads with VADIC"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "VADIC + UVM CFRP alive; 4254 unchanged; standing order runs through 8/2027"
         }
       ]
     },
     "WA": {
       "state": "Washington",
-      "last_reviewed": "2026-09-12",
-      "last_outcome": "verified",
-      "note": "Standing order, Medicaid coverage, PHRA mail, and Stop Overdose WA all confirmed current (stopoverdose.org 403'd on fetch, likely bot-block not dead)",
-      "reviews": 2,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "changed",
+      "note": "stopoverdose.org folding into DOH naloxone finder; swapped community entry + source; PHRA not a state program; ES too",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -1056,6 +1151,11 @@
           "date": "2026-09-12",
           "outcome": "verified",
           "note": "Standing order, Medicaid coverage, PHRA mail, and Stop Overdose WA all confirmed current (stopoverdose.org 403'd on fetch, likely bot-block not dead)"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "stopoverdose.org folding into DOH naloxone finder; swapped community entry + source; PHRA not a state program; ES too"
         }
       ]
     },

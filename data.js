@@ -17,7 +17,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Fastest: Pharmacy (Standing Order/OTC) or Jefferson County Health Dept.","barriers_and_workarounds":"Rural access limited; cost for uninsured. Use mail programs."},
     "sources":["https://www.alabamapublichealth.gov/pharmacy/opioid-reversal.html","https://www.alabamapublichealth.gov/pharmacy/assets/hb208.pdf","https://mh.alabama.gov/faq/standing-order-for-naloxone/","https://www.jcdh.org/SitePages/Programs-Services/CommunityHealth/SubstanceUseandAddiction/NaloxoneFentanylTraining.aspx","https://nextdistro.org/alnarcan"]
   },
-  { "state":"Alaska","abbreviation":"AK","last_updated":"2026-09-12",
+  { "state":"Alaska","abbreviation":"AK","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist Independent Prescribing","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects the caller and the overdosing person from prosecution for simple drug possession, but only if the caller stays at the scene and cooperates, including giving ID. Does not cover other charges."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacists prescribe independently.","medicaid_coverage_notes":"Covered. Adult copay is $0.50 if the drug costs $50 or less, $3.50 if more; kids exempt.","typical_cost":"OTC ~$45-65"},
@@ -30,7 +30,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy or Project HOPE partner.","barriers_and_workarounds":"Remote villages lack pharmacies; rely on mail/community programs."},
     "sources":["https://health.alaska.gov/en/services/project-hope-get-naloxone/","https://www.iknowmine.org/narcan","https://anthc.org/chvm/","https://codes.findlaw.com/ak/title-11-criminal-law/ak-st-sect-11-71-311.html","https://nastad.org/resources/pharmacists-authority-initiate-harm-reduction-services","https://health.alaska.gov/media/ux4ds44w/ada-compliant-2025-medicaid-recipient-handbook.pdf"]
   },
-  { "state":"Arizona","abbreviation":"AZ","last_updated":"2026-09-12",
+  { "state":"Arizona","abbreviation":"AZ","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide Standing Order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects both the caller and the overdose victim from possession, use, and drug paraphernalia charges (A.R.S. 13-3423); does not cover sale or other offenses."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Dispense under standing order.","medicaid_coverage_notes":"AHCCCS covers (no copay).","typical_cost":"OTC ~$45-65"},
@@ -43,7 +43,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Walk into any pharmacy; no Rx needed.","barriers_and_workarounds":"Cost for uninsured; use community programs."},
     "sources":["https://www.azdhs.gov/opioid/naloxone/index.php","https://www.azdhs.gov/documents/prevention/womens-childrens-health/injury-prevention/opioid-prevention/naloxone-standing-order.pdf","https://www.azleg.gov/ars/13/03423.htm","https://azahcccs.gov/Members/BehavioralHealthServices/OpioidUseDisorderAndTreatment/Responsiding_To_An_Opioid_Overdose.html","https://spwaz.org/get-supplies/","https://www.stopodaz.org","https://nextdistro.org/arizona"]
   },
-  { "state":"Arkansas","abbreviation":"AR","last_updated":"2026-09-12",
+  { "state":"Arkansas","abbreviation":"AR","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide Protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects both the caller and the overdosing person who seek help in good faith; immunity from arrest and simple-possession charges."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacists initiate therapy under protocol.","medicaid_coverage_notes":"Medicaid covers.","typical_cost":"OTC ~$45-65"},
@@ -53,18 +53,18 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy protocol or County Health Dept.","barriers_and_workarounds":"Rural access; use NEXT Distro."},
     "sources":["https://healthy.arkansas.gov/wp-content/uploads/Naloxone_Standing_Order_Dr_Bala.pdf","https://www.arorp.org/revivear-app/","https://nextdistro.org/arkansas","https://nastad.org/resources/pharmacists-authority-initiate-harm-reduction-services"]
   },
-  { "state":"California","abbreviation":"CA","last_updated":"2026-09-12",
+  { "state":"California","abbreviation":"CA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist Furnishing Protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"HSC 11376.5: caller and victim are immune from under-the-influence and personal-use possession/paraphernalia charges. Not sales, not DUI. Giving naloxone is separately protected (Civil Code 1714.22)."}},
     "access_channels":{
-      "pharmacies":{"mechanism":"Pharmacists furnish under protocol.","medicaid_coverage_notes":"Medi-Cal covers ($0 copay).","typical_cost":"CalRx $19/twin-pack direct; retail OTC ~$45-65"},
+      "pharmacies":{"mechanism":"Pharmacists furnish under protocol.","medicaid_coverage_notes":"Medi-Cal covers ($0 copay).","typical_cost":"CalRx $17.50/twin-pack + shipping; retail OTC ~$45-65"},
       "community_programs":[
         {"name":"DHCS Naloxone Distribution Project","services":"Free bulk naloxone for qualifying organizations","website":"https://californiaopioidresponse.org"},
         {"name":"Santa Barbara County Opioid Safety Coalition","services":"Local distribution and training","website":"https://opioidsafetysb.org"}
       ],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/california"},{"name":"CalRx Naloxone","cost":"$19 per twin-pack","website":"https://calrxnaloxone.com"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/california"},{"name":"CalRx Naloxone","cost":"$17.50 per twin-pack + shipping","website":"https://calrxnaloxone.com"}]
     },
-    "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy (ask for furnishing) or County Health Dept.","barriers_and_workarounds":"Cost is rarely the blocker here: CalRx ships a twin-pack for $19. NEXT Distro does not mail inside San Francisco."},
-    "sources":["https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11376.5","https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1714.22","https://www.dhcs.ca.gov/individuals/naloxone-distribution-project/","https://californiaopioidresponse.org/matproject/naloxone-distribution-project/","https://calrx.ca.gov/get-naloxone/","https://nextdistro.org/california"]
+    "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy (ask for furnishing) or County Health Dept.","barriers_and_workarounds":"Cost is rarely the blocker here: CalRx ships a twin-pack for $17.50 plus shipping. NEXT Distro does not mail inside San Francisco."},
+    "sources":["https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11376.5","https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1714.22","https://www.dhcs.ca.gov/individuals/naloxone-distribution-project/","https://californiaopioidresponse.org/matproject/naloxone-distribution-project/","https://calrx.ca.gov/get-naloxone/","https://calrxnaloxone.com/","https://nextdistro.org/california"]
   },
   { "state":"Colorado","abbreviation":"CO","last_updated":"2026-11-08",
     "legal_framework":{"naloxone_legal_status":"Statewide Standing Order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects caller and victim from drug/paraphernalia possession if they stay at the scene and cooperate; also shields anyone who gives naloxone, even if expired, in good faith."}},
@@ -302,7 +302,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"StopODNE.com locator for free NARCAN at participating pharmacies.","barriers_and_workarounds":"Rural awareness; use StopODNE map."},
     "sources":["https://stopodne.com/","https://www.npharm.org/ne-narcanprogram","https://dhhs.ne.gov/Pages/State-Opioid-Response.aspx","https://nebraskalegislature.gov/laws/statutes.php?statute=28-472"]
   },
-  { "state":"Nevada","abbreviation":"NV","last_updated":"2026-09-08",
+  { "state":"Nevada","abbreviation":"NV","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Immunity for possession/use."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -342,7 +342,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Order free by mail from NMDOH, or any pharmacy.","barriers_and_workarounds":"Rural access; NMDOH mails two free boxes to any address."},
     "sources":["https://www.nmharmreduction.org/naloxone-saves/","https://www.nmhealth.org/about/phd/idb/hrp/","https://nextdistro.org/newmexico"]
   },
-  { "state":"New York","abbreviation":"NY","last_updated":"2026-09-08",
+  { "state":"New York","abbreviation":"NY","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects helper/victim from possession charges."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered; N-CAP knocks up to $40 off a pharmacy copay (no enrollment).","typical_cost":"OTC ~$45"},
@@ -375,7 +375,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Call ND HHS for mail or Pharmacy.","barriers_and_workarounds":"Rural sparse population; mail order key."},
     "sources":["https://www.hhs.nd.gov/opioids","https://nextdistro.org/northdakota","https://ndlegis.gov/cencode/t19c03-1.pdf"]
   },
-  { "state":"Ohio","abbreviation":"OH","last_updated":"2026-09-08",
+  { "state":"Ohio","abbreviation":"OH","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"No prescription needed (pharmacy protocol)","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects seeker, helper, victim from minor possession. Can only be used twice; you must get a treatment screening and referral within 30 days."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacy protocol, no prescription.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -385,33 +385,33 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Project DAWN site or Pharmacy.","barriers_and_workarounds":"Project DAWN is very widespread."},
     "sources":["https://odh.ohio.gov/know-our-programs/project-dawn/","https://odh.ohio.gov/know-our-programs/oh-against-od/good-samaritan-law/call-no-matter-what","https://www.pharmacy.ohio.gov/naloxone","https://www.harmreductionohio.org/order-naloxone-free-from-harm-reduction-ohio/","https://nextdistro.org/ohio"]
   },
-  { "state":"Oklahoma","abbreviation":"OK","last_updated":"2026-09-12",
+  { "state":"Oklahoma","abbreviation":"OK","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist prescriptive authority","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects helper only (not victim)."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacist authority.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[
-        {"name":"OK I'm Ready","services":"Free mail-order naloxone, plus a locator map (fentanyl test strips are no longer mailed, but sold OTC)","website":"https://okimready.org/overdose/"},
+        {"name":"OK I'm Ready","services":"Free mail-order naloxone (shipping delayed as of Dec 2026), plus a list of pick-up locations (fentanyl test strips are no longer mailed, but sold OTC)","website":"https://okimready.org/overdose/"},
         {"name":"ODMHSAS Prevention","services":"Statewide prevention services"}
       ],
       "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/oklahoma"}]
     },
-    "practical_guidance":{"how_to_get_naloxone_quickly":"The state's naloxone vending machines are gone (canceled late 2024); a handful of communities run their own now. Order free Narcan by mail at https://okimready.org (test strips no longer mailed) or https://nextdistro.org/oklahoma","barriers_and_workarounds":"Victim not protected by Good Samaritan law; mail order is now the main free channel."},
-    "sources":["https://okimready.org/","https://nextdistro.org/oklahoma","https://oklahoma.gov/health/health-education/injury-prevention-service/drug-overdose/opioid-overdose/naloxone.html"]
+    "practical_guidance":{"how_to_get_naloxone_quickly":"The state's naloxone vending machines are gone (canceled late 2024); a handful of communities run their own now. Order free Narcan by mail at https://okimready.org (test strips no longer mailed) or https://nextdistro.org/oklahoma. OK I'm Ready mail is delayed right now, so if you need it soon use their pick-up locations or a pharmacy.","barriers_and_workarounds":"Victim not protected by Good Samaritan law; mail order is the main free channel, but OK I'm Ready shipping is delayed with no restart date."},
+    "sources":["https://okimready.org/","https://okimready.org/overdose/","https://nextdistro.org/oklahoma","https://oklahoma.gov/health/health-education/injury-prevention-service/drug-overdose/opioid-overdose/naloxone.html"]
   },
-  { "state":"Oregon","abbreviation":"OR","last_updated":"2026-09-12",
+  { "state":"Oregon","abbreviation":"OR","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist prescribing","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects caller and victim."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacist prescribing.","medicaid_coverage_notes":"Covered (OHP free).","typical_cost":"OTC ~$45"},
       "community_programs":[
-        {"name":"Save Lives Oregon","services":"Free supplies","website":"https://www.savelivesoregon.org"},
+        {"name":"Save Lives Oregon","services":"Free naloxone and supplies for eligible organizations (not individuals)","website":"https://www.savelivesoregon.org"},
         {"name":"County health departments","services":"Free distribution","website":"https://multco.us/info/overdose-prevention"}
       ],
-      "mail_based_programs":[{"name":"NEXT Distro / Project RED","cost":"Free","website":"https://nextdistro.org/oregon"}]
+      "mail_based_programs":[{"name":"Just in Case Oregon","cost":"Free","website":"https://justincaseoregon.org/"},{"name":"NEXT Distro / Project RED","cost":"Free","website":"https://nextdistro.org/oregon"}]
     },
-    "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy (OHP free) or County Health.","barriers_and_workarounds":"Cost if uninsured; use county health."},
-    "sources":["https://www.savelivesoregon.org/","https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/reverseoverdose.aspx"]
+    "practical_guidance":{"how_to_get_naloxone_quickly":"Order it free by mail at justincaseoregon.org (no ID or insurance needed), or get it at a pharmacy (OHP free) or county health.","barriers_and_workarounds":"Cost if uninsured; Just in Case Oregon mails it free anywhere in the state."},
+    "sources":["https://www.savelivesoregon.org/","https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/reverseoverdose.aspx","https://justincaseoregon.org/","https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/get-help.aspx","https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/partner-resources.aspx"]
   },
-  { "state":"Pennsylvania","abbreviation":"PA","last_updated":"2026-09-12",
+  { "state":"Pennsylvania","abbreviation":"PA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Limited immunity from charge and prosecution for personal-use drug possession, paraphernalia, and some probation/parole violations when someone in good faith reports an overdose, reasonably believes an overdose is occurring, stays with the victim, and cooperates with responders; the victim's immunity is contingent on the caller qualifying."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order and OTC. Pharmacies dispense under the standing order or sell it over the counter, and the standing order can be used for insurance coverage.","medicaid_coverage_notes":"Covered. PA Medical Assistance (fee-for-service and managed care) pays with no prior authorization and no quantity limit when billed under the standing order.","typical_cost":"OTC ~$40-50 cash for a two-dose box; often ~$44 with a GoodRx-style discount."},
@@ -421,17 +421,17 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Walk into a participating pharmacy and use the statewide standing order or buy OTC; request a free kit via the statewide Mail-to-Home Naloxone Program operated with Prevention Point Pittsburgh and NEXT Distro; or obtain no-cost naloxone from local Overdose Prevention Program and other community partners.","barriers_and_workarounds":"Immunity rules are conditional and can be confusing (contingent on caller behavior and covering only some offenses), not all pharmacies stock or actively promote naloxone, and people may face stigma or uncertainty about when they are legally protected."},
     "sources":["https://www.pa.gov/agencies/health/programs/opioids/naloxone","https://www.pa.gov/services/ddap/get-overdose-prevention-supplies-for-individuals","https://nextdistro.org/pachoice"]
   },
-  { "state":"Rhode Island","abbreviation":"RI","last_updated":"2026-09-12",
+  { "state":"Rhode Island","abbreviation":"RI","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Collaborative practice agreement","good_samaritan_overdose_immunity":{"exists":true,"scope":"Comprehensive protection."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Collaborative practice.","medicaid_coverage_notes":"Fully covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"Project Weber/RENEW","services":"Drop-in centers (Providence, Pawtucket, Kennedy Plaza) with free naloxone, syringe exchange, and fentanyl test strips","website":"https://weberrenew.org","phone":"401-383-4888"}],
-      "mail_based_programs":[{"name":"URI Community First Responder","cost":"Free","website":"https://web.uri.edu/pharmacy/community-first-responder-program/"}]
+      "mail_based_programs":[{"name":"Prevent Overdose RI","cost":"Free","website":"https://preventoverdoseri.org/get-naloxone/"},{"name":"URI Community First Responder","cost":"Free","website":"https://web.uri.edu/pharmacy/community-first-responder-program/"}]
     },
-    "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy or URI Mail Program.","barriers_and_workarounds":"Excellent access state."},
+    "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy, or free by mail from Prevent Overdose RI or the URI program.","barriers_and_workarounds":"Excellent access state."},
     "sources":["https://preventoverdoseri.org/get-naloxone/","https://poniri.org/","https://nextdistro.org/rhodeisland"]
   },
-  { "state":"South Carolina","abbreviation":"SC","last_updated":"2026-09-12",
+  { "state":"South Carolina","abbreviation":"SC","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Joint protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"Caller protected only if reasonably first (give name, stay); victim separately immune."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Joint Protocol.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -441,8 +441,8 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Community Distributor or Pharmacy.","barriers_and_workarounds":"First caller limit; community dist. advised."},
     "sources":["https://dph.sc.gov/diseases-conditions/substance-use-prevention-resources/naloxone-distribution-and-opioid-overdose","https://bhdd.sc.gov/office-substance-use-services/services/prevention/overdose-death-prevention","https://nextdistro.org/southcarolina"]
   },
-  { "state":"South Dakota","abbreviation":"SD","last_updated":"2026-09-12",
-    "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects caller and self-reporters from possession/use charges if they stay and cooperate, but only once per person, ever (SDCL 34-20A-113)."}},
+  { "state":"South Dakota","abbreviation":"SD","last_updated":"2026-12-05",
+    "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Caller (if they stay and cooperate) and the person overdosing (no matter who called) are immune from possession/use charges, but only for evidence found because of the call, and only once per person, ever (SDCL 34-20A-110, -111, -113)."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"SD Dept of Health","services":"Free kits to organizations","website":"https://doh.sd.gov/healthcare-professionals/ems-trauma-program/sd-naloxone-project/"},{"name":"Emily's Hope PORT","services":"Free naloxone + test strips and peer support for overdose survivors (9 eastern SD counties)","website":"https://emilyshope.charity/our-impact/port/","phone":"605-215-0654"}],
@@ -451,17 +451,17 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy, NEXT Distro by mail, or call the SD Opioid Resource Hotline (1-800-920-4343, or text OPIOID to 898211).","barriers_and_workarounds":"Immunity is one-time-only per person; mail order preferred."},
     "sources":["https://doh.sd.gov/healthcare-professionals/ems-trauma-program/sd-naloxone-project/","https://doh.sd.gov/licensing-and-records/boards/pharmacy/naloxone-standing-order/","https://nextdistro.org/southdakota","https://sdlegislature.gov/api/Statutes/34-20A.html"]
   },
-  { "state":"Tennessee","abbreviation":"TN","last_updated":"2026-09-12",
+  { "state":"Tennessee","abbreviation":"TN","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Caller and person overdosing are immune from simple-possession charges; civil immunity for administering naloxone. No training required."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"TennCare covers up to 2 naloxone products/month, max $5 copay.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"TN Save a Life (ROPS)","services":"Free naloxone training + distribution via Regional Overdose Prevention Specialists","website":"https://www.tn.gov/behavioral-health/substance-abuse-services/prevention/rops.html"},{"name":"Hellbender Harm Reduction","services":"Free NARCAN by mail (NEXT Distro's Tennessee fulfillment partner)","website":"https://www.hellbenderharmreduction.org/"}],
       "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/tennessee"}]
     },
-    "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy (no Rx) or a Regional Overdose Prevention Specialist (ROPS). NEXT Distro mail is running again too.","barriers_and_workarounds":"Rural access is the main gap; ROPS, pharmacies, and mail order all work now."},
+    "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy (no Rx) or a Regional Overdose Prevention Specialist (ROPS). NEXT Distro mails it free through Hellbender Harm Reduction.","barriers_and_workarounds":"Rural access is the main gap; ROPS, pharmacies, and mail order all help."},
     "sources":["https://www.tn.gov/behavioral-health/substance-abuse-services/prevention/rops.html","https://nextdistro.org/tennessee","https://www.hellbenderharmreduction.org/","https://law.justia.com/codes/tennessee/title-63/chapter-1/part-1/section-63-1-156/"]
   },
-  { "state":"Texas","abbreviation":"TX","last_updated":"2026-09-12",
+  { "state":"Texas","abbreviation":"TX","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Weak: a defense (not immunity) for the first caller on small possession, and it cannot be reused within 18 months. Administering naloxone is separately shielded."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -471,7 +471,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"More Narcan Please shut down Feb 2024. Free mail + 10 regional hubs now at Naloxone Texas (naloxonetexas.com), or pharmacy standing order.","barriers_and_workarounds":"Weak immunity; cost barriers."},
     "sources":["https://naloxonetexas.com/","https://nextdistro.org/texas","https://bewelltexas.org","https://www.texastribune.org/2024/05/30/texas-hhsc-narcan-distribution/"]
   },
-  { "state":"Utah","abbreviation":"UT","last_updated":"2026-09-12",
+  { "state":"Utah","abbreviation":"UT","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Limited: an affirmative defense for certain possession/paraphernalia charges when someone reports an overdose, stays, and cooperates; not blanket immunity from arrest or all charges."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order plus OTC. Pharmacists dispense under the standing order, and Narcan is also sold over the counter.","medicaid_coverage_notes":"Covered. Utah Medicaid covers all opioid antagonists under the standing order with no prior authorization.","typical_cost":"OTC ~$45 (varies $35-50)"},
@@ -481,7 +481,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy (standing order or OTC) or free kits from sites listed on Stop the Opidemic and UtahNaloxone.org (health departments, libraries, community partners)","barriers_and_workarounds":"Rural pharmacy access; out-of-pocket cost for uninsured people; variable pharmacy stocking; confusion about legal protections and OTC vs prescription routes."},
     "sources":["https://opidemic.utah.gov/","https://www.utahnaloxone.org/","https://nextdistro.org/utah"]
   },
-  { "state":"Vermont","abbreviation":"VT","last_updated":"2026-09-12",
+  { "state":"Vermont","abbreviation":"VT","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"18 V.S.A. 4254: caller and victim protected from arrest and prosecution for drug possession and related violations."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -491,7 +491,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Order a free kit (no training needed) from VADIC at vthelplink.org, complete the UVM Community First Responder training for a mailed kit, or ask any pharmacy.","barriers_and_workarounds":"Strong laws aid access."},
     "sources":["https://www.healthvermont.gov/alcohol-drugs/overdose-response/respond-overdose","https://www.uvm.edu/extension/community-first-responder-program","https://vadic.vthelplink.org/overdose-prevention-kit.html","https://legislature.vermont.gov/statutes/section/18/084/04254"]
   },
-  { "state":"Virginia","abbreviation":"VA","last_updated":"2026-09-12",
+  { "state":"Virginia","abbreviation":"VA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"HB 2117 (2025): good-faith callers and helpers cannot be arrested or prosecuted for personal-use possession, or jailed for a related probation/parole violation. Excludes distribution, felon-in-possession, outstanding warrants."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -505,15 +505,15 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"REVIVE! offers free training and naloxone through local health departments and CSBs (find yours on the dbhds.virginia.gov REVIVE page). Any pharmacy works too, and nextdistro.org/virginia mails it free.","barriers_and_workarounds":"Rural SW VA has dedicated programs."},
     "sources":["https://dbhds.virginia.gov/behavioral-health/substance-abuse-services/revive/","https://nextdistro.org/virginia","https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-251.03/"]
   },
-  { "state":"Washington","abbreviation":"WA","last_updated":"2026-09-12",
+  { "state":"Washington","abbreviation":"WA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"RCW 69.50.315: caller and victim protected from simple-possession prosecution; not distribution, and evidence stays usable for other charges."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
-      "community_programs":[{"name":"Stop Overdose WA","services":"Statewide resources","website":"https://stopoverdose.org/"}],
+      "community_programs":[{"name":"WA DOH Naloxone Finder","services":"Map of free naloxone sites: syringe programs, vending boxes, mobile delivery, health departments","website":"https://doh.wa.gov/you-and-your-family/drug-user-health/naloxone-finder"}],
       "mail_based_programs":[{"name":"People's Harm Reduction Alliance","cost":"Free","website":"https://phra.org/naloxone"}]
     },
-    "practical_guidance":{"how_to_get_naloxone_quickly":"Free naloxone by mail from People's Harm Reduction Alliance (phra.org/naloxone), a pharmacy (no Rx), or find a site at stopoverdose.org.","barriers_and_workarounds":"State mail program is robust."},
-    "sources":["https://doh.wa.gov/you-and-your-family/drug-user-health/overdose-education-naloxone-distribution","https://stopoverdose.org/find-naloxone-near-me-washington-state/","https://app.leg.wa.gov/rcw/default.aspx?cite=69.50.315"]
+    "practical_guidance":{"how_to_get_naloxone_quickly":"Free naloxone by mail from People's Harm Reduction Alliance (phra.org/naloxone), a pharmacy (no Rx), or find a free site on the state's naloxone finder.","barriers_and_workarounds":"Free mail program (PHRA) is robust."},
+    "sources":["https://doh.wa.gov/you-and-your-family/drug-user-health/overdose-education-naloxone-distribution","https://doh.wa.gov/you-and-your-family/drug-user-health/naloxone-finder","https://app.leg.wa.gov/rcw/default.aspx?cite=69.50.315"]
   },
   { "state":"West Virginia","abbreviation":"WV","last_updated":"2026-09-12",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Caller who stays and IDs themselves is immune from minor possession, underage-drinking, and public-intox charges. The overdose victim gets the same but must complete a court-approved treatment program."}},

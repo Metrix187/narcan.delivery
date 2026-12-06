@@ -143,10 +143,10 @@ window.NALOXONE_ES = {
     "gs_scope": "Protege a quien llama y a la víctima de cargos por posesión de drogas cuando se busca ayuda de buena fe.",
     "pharmacy_mechanism": "Cualquier farmacia la entrega bajo la orden permanente estatal; disponible sin receta.",
     "medicaid_notes": "Cubierta por Apple Health, $0.",
-    "typical_cost": "Sin receta ~$45; gratis por correo del programa estatal",
-    "how": "El programa de correo gratuito de naloxona del WA DOH la entrega en tu casa cuando pides en línea, o puedes recogerla en una farmacia sin receta; empieza en el DOH Naloxone Finder (doh.wa.gov o stopoverdose.org). El programa OEND abastece a organizaciones comunitarias, y programas de condados como el de King County la distribuyen gratis.",
-    "barriers": "El programa estatal de correo es sólido y está diseñado para personas lejos de los servicios; solo deja tiempo para el envío.",
-    "community_services": ["Recursos estatales"]
+    "typical_cost": "Sin receta ~$45; gratis por correo de People's Harm Reduction Alliance",
+    "how": "People's Harm Reduction Alliance la envía gratis a tu casa (phra.org/naloxone), o puedes recogerla en una farmacia sin receta; busca sitios gratis en el DOH Naloxone Finder (doh.wa.gov). El programa OEND abastece a organizaciones comunitarias, y programas de condados como el de King County la distribuyen gratis.",
+    "barriers": "El programa de correo gratuito (PHRA) es sólido y está diseñado para personas lejos de los servicios; solo deja tiempo para el envío.",
+    "community_services": ["Mapa de sitios con naloxona gratis"]
   },
   "PA": {
     "naloxone_legal_status": "Orden permanente estatal",
@@ -204,9 +204,9 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Los farmacéuticos recetan o entregan bajo la orden permanente de OHA o el protocolo de OBOP; disponible sin receta.",
     "medicaid_notes": "El Oregon Health Plan la cubre a $0.",
     "typical_cost": "Sin receta ~$45; gratis mediante programas de jeringas (SSP) y socios del clearinghouse",
-    "how": "El Save Lives Oregon Harm Reduction Clearinghouse abastece de naloxona gratis a organizaciones comunitarias en todo el estado; encuentra un socio cerca de ti en savelivesoregon.org. Los programas de jeringas dan kits gratis y tiras reactivas de fentanilo a las personas que consumen drogas, la página de reversión de sobredosis de OHA lista cada ruta, y los departamentos de salud de los condados la distribuyen, algunos con estaciones de recogida sin barreras.",
+    "how": "Pide naloxona gratis por correo en justincaseoregon.org, sin identificación ni seguro. El Save Lives Oregon Harm Reduction Clearinghouse abastece de naloxona gratis a organizaciones comunitarias en todo el estado; encuentra un socio cerca de ti en savelivesoregon.org. Los programas de jeringas dan kits gratis y tiras reactivas de fentanilo a las personas que consumen drogas, la página de reversión de sobredosis de OHA lista cada ruta, y los departamentos de salud de los condados la distribuyen, algunos con estaciones de recogida sin barreras.",
     "barriers": "El costo si no tienes seguro en la farmacia; los socios del clearinghouse y los departamentos de salud de los condados son gratis.",
-    "community_services": ["Suministros gratis", "Distribución gratuita"]
+    "community_services": ["Naloxona y suministros gratis para organizaciones elegibles (no para personas)", "Distribución gratuita"]
   },
   "IN": {
     "naloxone_legal_status": "Aaron's Law / orden permanente",
@@ -234,9 +234,9 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Los farmacéuticos la entregan sin receta; disponible sin receta.",
     "medicaid_notes": "Cubierta por SoonerCare.",
     "typical_cost": "Sin receta ~$45; gratis por correo a través de OK I'M READY",
-    "how": "Las 25 máquinas expendedoras de naloxona del estado se retiraron a finales de 2024. El reemplazo es el programa de correo OK I'M READY (ODMHSAS): pide Narcan y tiras reactivas de fentanilo gratis enviados a tu casa en okimready.org. NEXT Distro también la envía gratis en nextdistro.org/oklahoma, y la información de naloxona de OSDH está en oklahoma.gov.",
-    "barriers": "La víctima no tiene protección del Buen Samaritano, así que planifica en consecuencia. Las máquinas expendedoras ya no están, así que el pedido por correo es ahora el principal canal gratuito.",
-    "community_services": ["Pedidos gratis en línea y máquinas expendedoras", "Servicios de prevención estatales"]
+    "how": "Las 25 máquinas expendedoras de naloxona del estado se retiraron a finales de 2024. El reemplazo es el programa de correo OK I'M READY (ODMHSAS): pide Narcan gratis enviado a tu casa en okimready.org (las tiras reactivas ya no se envían). Ahora mismo sus envíos tienen retraso, así que si la necesitas pronto usa sus puntos de recogida o una farmacia. NEXT Distro también la envía gratis en nextdistro.org/oklahoma, y la información de naloxona de OSDH está en oklahoma.gov.",
+    "barriers": "La víctima no tiene protección del Buen Samaritano, así que planifica en consecuencia. Las máquinas expendedoras ya no están, así que el pedido por correo es el principal canal gratuito, aunque los envíos de OK I'm Ready tienen retraso sin fecha de reanudación.",
+    "community_services": ["Pedidos gratis por correo (con retraso) y lista de puntos de recogida", "Servicios de prevención estatales"]
   },
   "KS": {
     "naloxone_legal_status": "Protocolo farmacéutico estatal",
@@ -480,7 +480,7 @@ window.NALOXONE_ES = {
   },
   "SD": {
     "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "Dakota del Sur sí tiene inmunidad (SDCL 34-20A-111). Protege a quien llama, y a quienes se autodenuncian, de cargos por posesión y uso si se quedan y cooperan, pero solo aplica una vez por persona, para siempre.",
+    "gs_scope": "Dakota del Sur sí tiene inmunidad (SDCL 34-20A-111). Protege a quien llama (si se queda y coopera) y a la persona con la sobredosis (sin importar quién llamó) de cargos por posesión y uso, pero solo por pruebas encontradas a raíz de la llamada, y solo una vez por persona, para siempre.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente; disponible sin receta.",
     "medicaid_notes": "Cubierta por Medicaid de Dakota del Sur.",
     "typical_cost": "Sin receta ~$45; gratis por correo",
