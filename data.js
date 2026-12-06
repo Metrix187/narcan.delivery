@@ -38,7 +38,7 @@ window.NALOXONE_DATA = [
         {"name":"Arizona Dept. of Health Services","services":"Provides free naloxone to community organizations","website":"https://www.azdhs.gov/opioid/"},
         {"name":"Sonoran Prevention Works","services":"Free naloxone by mail for Arizona residents who do not live near an SPW outreach site, plus in-person outreach in 7 counties","website":"https://spwaz.org/get-supplies/","phone":"480-442-7086"}
       ],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/arizona"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/arizona"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Walk into any pharmacy; no Rx needed.","barriers_and_workarounds":"Cost for uninsured; use community programs."},
     "sources":["https://www.azdhs.gov/opioid/naloxone/index.php","https://www.azdhs.gov/documents/prevention/womens-childrens-health/injury-prevention/opioid-prevention/naloxone-standing-order.pdf","https://www.azleg.gov/ars/13/03423.htm","https://azahcccs.gov/Members/BehavioralHealthServices/OpioidUseDisorderAndTreatment/Responsiding_To_An_Opioid_Overdose.html","https://spwaz.org/get-supplies/","https://www.stopodaz.org","https://nextdistro.org/arizona"]
@@ -144,7 +144,7 @@ window.NALOXONE_DATA = [
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacist prescriptive authority.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"Central District Health","services":"Free naloxone via walk-in \"Barney Box\" locations and free mail order (covers Ada, Boise, Elmore, and Valley counties)","website":"https://cdh.idaho.gov/support-programs/drug-overdose-prevention/","phone":"208-401-5104"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/idaho"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/idaho"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy, NEXT Distro mail, or Central District Health (walk-in/mail, SW Idaho only).","barriers_and_workarounds":"IHRP closed in 2024; NEXT Distro mail or CDH (SW Idaho only) fill the gap."},
     "sources":["https://legislature.idaho.gov/statutesrules/idstat/Title37/T37CH27/SECT37-2739C/","https://codes.findlaw.com/id/title-37-food-drugs-and-oil/id-st-sect-37-2739c/","https://blog.idahoreports.idahoptv.org/2024/06/04/jfac-hears-update-on-harm-reduction-project-investigation/","https://www.boisestatepublicradio.org/politics-government/2024-06-05/jfac-idaho-needle-exchange-investigation","https://cdh.idaho.gov/news/cdh-and-health-care-partners-providing-free-naloxone-distribution/","https://cdh.idaho.gov/support-programs/drug-overdose-prevention/","https://nextdistro.org/idaho","https://healthandwelfare.idaho.gov/services-programs/behavioral-health/naloxone-information"]
@@ -154,7 +154,7 @@ window.NALOXONE_DATA = [
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide Standing Order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"Chicago Recovery Alliance","services":"Free naloxone and outreach","website":"https://anypositivechange.org","phone":"773-367-3771"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/illinois"},{"name":"Live4Lali","cost":"Free","website":"https://live4lali.org/our-programs/harmreductionoutreach/","phone":"224-297-4393"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/illinois"},{"name":"Live4Lali","cost":"Free","website":"https://live4lali.org/our-programs/harmreductionoutreach/","phone":"224-297-4393"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy or CRA vans (Chicago).","barriers_and_workarounds":"Quantity limits in immunity law."},
     "sources":["https://dph.illinois.gov/topics-services/opioids/overdose-reversal/standardized-procedure.html","https://www.dhs.state.il.us/page.aspx?item=58142","https://nextdistro.org/illinois","https://anypositivechange.org","https://www.illinoisharmreduction.org/end-criminalization","https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=072005700K414"]
@@ -169,12 +169,12 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"OptIN.in.gov locator or NaloxBoxes.","barriers_and_workarounds":"Rural access; check NaloxBox locations."},
     "sources":["https://www.overdoselifeline.org/naloxone-indiana-distribution/","https://optin.in.gov","https://www.in.gov/health/overdose-prevention/naloxone/","https://codes.findlaw.com/in/title-16-health/in-code-sect-16-42-27-2/","https://www.in.gov/health/overdose-prevention/files/Aarons-Law-Primer.pdf"]
   },
-  { "state":"Iowa","abbreviation":"IA","last_updated":"2026-10-15",
+  { "state":"Iowa","abbreviation":"IA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"One-time immunity for reporter AND the overdose victim; must call first, give your name, and stay on scene."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"Iowa HHS Naloxone Distribution Sites","services":"State list of community sites handing out free naloxone","website":"https://hhs.iowa.gov/health-prevention/addiction-substance-use-disorders/medications-addiction-treatment/naloxone-distribution-sites"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/iowa"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/iowa"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"State TeleNaloxone mail program ENDED Sept 2024. Since June 2026, participating pharmacies hand out free HHS-paid Narcan (via Narcan Direct). Find them, plus community orgs and vending machines, via https://www.naloxoneiowa.org","barriers_and_workarounds":"No state mail program anymore; Good Samaritan immunity is one-time-only."},
     "sources":["https://www.naloxoneiowa.org/","https://hhs.iowa.gov/health-prevention/addiction-substance-use-disorders/medications-addiction-treatment/naloxone","https://hhs.iowa.gov/health-prevention/addiction-substance-use-disorders/medications-addiction-treatment/naloxone-distribution-sites","https://www.legis.iowa.gov/docs/code/124.418.pdf","https://www.iarx.org/naloxone"]
@@ -249,7 +249,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy or NEXT Distro.","barriers_and_workarounds":"Rural access; mail order is key."},
     "sources":["https://www.michigan.gov/opioids","https://nextdistro.org/michigan","https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2026/03/05/naloxone"]
   },
-  { "state":"Minnesota","abbreviation":"MN","last_updated":"2026-08-02",
+  { "state":"Minnesota","abbreviation":"MN","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"Steve's Law: protects caller and person overdosing from possession/sharing charges. Caller must give their name, stay at the scene, and cooperate with responders to qualify."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Protocol.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -317,7 +317,7 @@ window.NALOXONE_DATA = [
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"The Doorway NH","services":"Regional access hubs","website":"https://www.thedoorway.nh.gov/","phone":"211"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/newhampshire"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/newhampshire"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Call 2-1-1 or visit Doorway hub.","barriers_and_workarounds":"Travel to hubs; mail order backup."},
     "sources":["https://www.thedoorway.nh.gov/","https://www.nhhrc.org/nhssps","https://nextdistro.org/newhampshire","https://gc.nh.gov/rsa/html/xxx/318-b/318-B-28-b.htm"]
@@ -337,7 +337,7 @@ window.NALOXONE_DATA = [
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"Covered (no copay).","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"CORE Program","services":"Free virtual training and kits","website":"https://projectecho.unm.edu/new-mexico-opioid-use-disorder-continuing-education/","phone":"505-925-1116"}],
-      "mail_based_programs":[{"name":"NM Dept of Health Harm Reduction","cost":"Free","website":"https://www.nmharmreduction.org/naloxone-saves/"},{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/newmexico"}]
+      "mail_based_programs":[{"name":"NM Dept of Health Harm Reduction","cost":"Free","website":"https://www.nmharmreduction.org/naloxone-saves/"},{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/newmexico"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Order free by mail from NMDOH, or any pharmacy.","barriers_and_workarounds":"Rural access; NMDOH mails two free boxes to any address."},
     "sources":["https://www.nmharmreduction.org/naloxone-saves/","https://www.nmhealth.org/about/phd/idb/hrp/","https://nextdistro.org/newmexico"]
@@ -436,7 +436,7 @@ window.NALOXONE_DATA = [
     "access_channels":{
       "pharmacies":{"mechanism":"Joint Protocol.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"SC BHDD Community Naloxone Distributors (formerly DAODAS)","services":"Free kits through community distributor organizations statewide","website":"https://bhdd.sc.gov/office-substance-use-services/services/prevention/overdose-death-prevention"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/southcarolina"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/southcarolina"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Community Distributor or Pharmacy.","barriers_and_workarounds":"First caller limit; community dist. advised."},
     "sources":["https://dph.sc.gov/diseases-conditions/substance-use-prevention-resources/naloxone-distribution-and-opioid-overdose","https://bhdd.sc.gov/office-substance-use-services/services/prevention/overdose-death-prevention","https://nextdistro.org/southcarolina"]
@@ -446,7 +446,7 @@ window.NALOXONE_DATA = [
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"SD Dept of Health","services":"Free kits to organizations","website":"https://doh.sd.gov/healthcare-professionals/ems-trauma-program/sd-naloxone-project/"},{"name":"Emily's Hope PORT","services":"Free naloxone + test strips and peer support for overdose survivors (9 eastern SD counties)","website":"https://emilyshope.charity/our-impact/port/","phone":"605-215-0654"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/southdakota"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/southdakota"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy, NEXT Distro by mail, or call the SD Opioid Resource Hotline (1-800-920-4343, or text OPIOID to 898211).","barriers_and_workarounds":"Immunity is one-time-only per person; mail order preferred."},
     "sources":["https://doh.sd.gov/healthcare-professionals/ems-trauma-program/sd-naloxone-project/","https://doh.sd.gov/licensing-and-records/boards/pharmacy/naloxone-standing-order/","https://nextdistro.org/southdakota","https://sdlegislature.gov/api/Statutes/34-20A.html"]
@@ -515,18 +515,18 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Free naloxone by mail from People's Harm Reduction Alliance (phra.org/naloxone), a pharmacy (no Rx), or find a free site on the state's naloxone finder.","barriers_and_workarounds":"Free mail program (PHRA) is robust."},
     "sources":["https://doh.wa.gov/you-and-your-family/drug-user-health/overdose-education-naloxone-distribution","https://doh.wa.gov/you-and-your-family/drug-user-health/naloxone-finder","https://app.leg.wa.gov/rcw/default.aspx?cite=69.50.315"]
   },
-  { "state":"West Virginia","abbreviation":"WV","last_updated":"2026-09-12",
+  { "state":"West Virginia","abbreviation":"WV","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Caller who stays and IDs themselves is immune from minor possession, underage-drinking, and public-intox charges. The overdose victim gets the same but must complete a court-approved treatment program."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"Covered; copay is $3 or less per month.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"SOAR WV","services":"Naloxone resource page (their own locator map is outdated, per the org -- ask a local pharmacist or use a mail program instead)","website":"https://soarwv.org/resources/naloxone-narcan/"},{"name":"WV Drug Intervention Institute (Nalox(ONE) WV)","services":"Free/low-cost naloxone co-dispensed at partner pharmacies, plus free online naloxone training","website":"https://www.wvdii.org/naloxonewv"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/westvirginia"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/westvirginia"}]
     },
     "practical_guidance":{"how_to_get_naloxone_quickly":"Harm Reduction Program or Pharmacy.","barriers_and_workarounds":"Pharmacy barriers; use community sites."},
     "sources":["https://soarwv.org/resources/naloxone-narcan/","https://nextdistro.org/westvirginia","https://www.wvdii.org/naloxonewv"]
   },
-  { "state":"Wisconsin","abbreviation":"WI","last_updated":"2026-09-12",
-    "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Wis. Stat. 961.443: immunity from possession/paraphernalia prosecution for the caller who seeks help, but not for the person who overdosed, and it doesn't cover probation or parole revocation. A bill to expand this (restore victim protection) is pending in the legislature."}},
+  { "state":"Wisconsin","abbreviation":"WI","last_updated":"2026-12-05",
+    "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Wis. Stat. 961.443: immunity from possession/paraphernalia prosecution for the caller who seeks help, but not for the person who overdosed, and it doesn't cover probation or parole revocation."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"Naloxone Direct Program","services":"Free naloxone for county/tribal health depts, EMS, law enforcement, and community orgs to distribute","website":"https://www.dhs.wisconsin.gov/opioids/narcan-direct.htm"},{"name":"Nalox-ZONE","services":"Free 24/7 public naloxone boxes, 600+ across 60 counties","website":"https://wisconsinvoicesforrecovery.org/naloxzone/"}],
@@ -535,14 +535,14 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"A 24/7 Nalox-ZONE box (600+ across 60 counties) is usually fastest; a participating pharmacy also works.","barriers_and_workarounds":"Check enrolled pharmacy list."},
     "sources":["https://www.dhs.wisconsin.gov/aoda/naloxone.htm","https://www.dhs.wisconsin.gov/opioids/narcan-direct.htm","https://wisconsinvoicesforrecovery.org/naloxzone/","https://nextdistro.org/wisconsin"]
   },
-  { "state":"Wyoming","abbreviation":"WY","last_updated":"2026-10-15",
+  { "state":"Wyoming","abbreviation":"WY","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist prescriptive authority","good_samaritan_overdose_immunity":{"exists":true,"scope":"SF0074 (2025): last state to adopt immunity. Good-faith callers who stay are protected, up to 2 incidents per 12 months (2nd requires agreeing to treatment)."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacist authority.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
       "community_programs":[{"name":"Wyoming Dept. of Health","services":"Free NARCAN for organizations + overdose response training","website":"https://health.wyo.gov/publichealth/prevention/substanceabuseandsuicide/opioid/opioid-overdose-response/"}],
-      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free","website":"https://nextdistro.org/wyoming"}]
+      "mail_based_programs":[{"name":"NEXT Distro","cost":"Free (injectable or expired Narcan)","website":"https://nextdistro.org/wyoming"}]
     },
-    "practical_guidance":{"how_to_get_naloxone_quickly":"Any pharmacy sells NARCAN OTC, or order it free by mail from NEXT Distro. Businesses and organizations can get free state-supplied NARCAN through WDH (health.wyo.gov opioid overdose response page).","barriers_and_workarounds":"Rural; new law improves safety."},
+    "practical_guidance":{"how_to_get_naloxone_quickly":"Any pharmacy sells NARCAN OTC, or order free injectable naloxone (or expired NARCAN) by mail from NEXT Distro. Businesses and organizations can get free state-supplied NARCAN through WDH (health.wyo.gov opioid overdose response page).","barriers_and_workarounds":"Rural, so mail and pharmacies matter; the 2025 Good Samaritan law makes calling 911 safer."},
     "sources":["https://health.wyo.gov/publichealth/prevention/substanceabuseandsuicide/opioid/opioid-overdose-response/","https://nextdistro.org/wyoming"]
   }
 ];

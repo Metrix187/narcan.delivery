@@ -514,8 +514,8 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Los farmacéuticos recetan o entregan directamente; disponible sin receta.",
     "medicaid_notes": "Cubierta por Medicaid de Wyoming.",
     "typical_cost": "Sin receta ~$45",
-    "how": "Cualquier farmacia vende NARCAN sin receta. Las empresas y organizaciones también pueden obtener Narcan gratuito suministrado por el estado para distribuir (página de respuesta a sobredosis de opioides en health.wyo.gov), y hay correo gratis mediante NEXT Distro (nextdistro.org).",
-    "barriers": "La ley del Buen Samaritano es completamente nueva (2025), así que la concienciación pública es mínima. Wyoming es muy rural, así que el pedido gratis por correo (NEXT Distro) sigue siendo muy útil.",
+    "how": "Cualquier farmacia vende NARCAN sin receta. Las empresas y organizaciones también pueden obtener Narcan gratuito suministrado por el estado para distribuir (página de respuesta a sobredosis de opioides en health.wyo.gov), y NEXT Distro envía gratis por correo naloxona inyectable o NARCAN vencido (nextdistro.org).",
+    "barriers": "La ley del Buen Samaritano es reciente (2025), así que la concienciación pública es mínima. Wyoming es muy rural, así que el pedido gratis por correo (NEXT Distro) sigue siendo muy útil.",
     "community_services": ["Recursos de respuesta a sobredosis"]
   }
 };

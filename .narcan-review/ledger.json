@@ -292,10 +292,10 @@
     },
     "IA": {
       "state": "Iowa",
-      "last_reviewed": "2026-10-15",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "iowaharmreductioncoalition.org expired, now a parked ad page - swapped IHRC for the Iowa HHS naloxone distribution sites list. noted June 2026 pharmacy switch from MedOne to Narcan Direct (still free)",
-      "reviews": 3,
+      "note": "Narcan Direct pharmacies + HHS sites ok; NEXT mail is injectable/expired only; 'vending machines' not on naloxoneiowa.org, kept, unconfirmed",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -311,6 +311,11 @@
           "date": "2026-10-15",
           "outcome": "changed",
           "note": "iowaharmreductioncoalition.org expired, now a parked ad page - swapped IHRC for the Iowa HHS naloxone distribution sites list. noted June 2026 pharmacy switch from MedOne to Narcan Direct (still free)"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "Narcan Direct pharmacies + HHS sites ok; NEXT mail is injectable/expired only; 'vending machines' not on naloxoneiowa.org, kept, unconfirmed"
         }
       ]
     },
@@ -556,10 +561,10 @@
     },
     "MN": {
       "state": "Minnesota",
-      "last_reviewed": "2026-10-15",
-      "last_outcome": "changed",
-      "note": "MDH moved its opioid pages under /communities/overdose/; old naloxone page 403s, source swapped to the overdose index",
-      "reviews": 3,
+      "last_reviewed": "2026-12-05",
+      "last_outcome": "verified",
+      "note": "HRS, IPTF 612 number, SRHN, 604A.05 unchanged (HF 3613 not enacted); MDH pages 403 bot wall",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -575,6 +580,11 @@
           "date": "2026-10-15",
           "outcome": "changed",
           "note": "MDH moved its opioid pages under /communities/overdose/; old naloxone page 403s, source swapped to the overdose index"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "verified",
+          "note": "HRS, IPTF 612 number, SRHN, 604A.05 unchanged (HF 3613 not enacted); MDH pages 403 bot wall"
         }
       ]
     },
@@ -1161,10 +1171,10 @@
     },
     "WI": {
       "state": "Wisconsin",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "Good Samaritan scope was wrongly described as 'broad emergency immunity' -- actually caller-only, no victim protection, no probation/parole coverage (expansion bill pending); renamed NARCAN Direct to its current name Naloxone Direct; confirmed Nalox-ZONE 600+/60 counties",
-      "reviews": 2,
+      "note": "AB 904 (victim protection) failed 3/23/2026, dropped 'pending' line; Nalox-ZONE '24/7' not on its page, kept, unconfirmed",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -1175,15 +1185,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "Good Samaritan scope was wrongly described as 'broad emergency immunity' -- actually caller-only, no victim protection, no probation/parole coverage (expansion bill pending); renamed NARCAN Direct to its current name Naloxone Direct; confirmed Nalox-ZONE 600+/60 counties"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "AB 904 (victim protection) failed 3/23/2026, dropped 'pending' line; Nalox-ZONE '24/7' not on its page, kept, unconfirmed"
         }
       ]
     },
     "WV": {
       "state": "West Virginia",
-      "last_reviewed": "2026-09-12",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "SOAR WV's own naloxone locator map is outdated per the org itself; added WV Drug Intervention Institute's Nalox(ONE) WV program; added Medicaid copay figure; dropped oeps.wv.gov source (unrelated to naloxone)",
-      "reviews": 2,
+      "note": "SOAR + WVDII alive; NEXT mail here is injectable/expired Narcan (unaffiliated state flow), cost tag says so",
+      "reviews": 3,
       "history": [
         {
           "date": "2026-07-19",
@@ -1194,15 +1209,20 @@
           "date": "2026-09-12",
           "outcome": "changed",
           "note": "SOAR WV's own naloxone locator map is outdated per the org itself; added WV Drug Intervention Institute's Nalox(ONE) WV program; added Medicaid copay figure; dropped oeps.wv.gov source (unrelated to naloxone)"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "SOAR + WVDII alive; NEXT mail here is injectable/expired Narcan (unaffiliated state flow), cost tag says so"
         }
       ]
     },
     "WY": {
       "state": "Wyoming",
-      "last_reviewed": "2026-10-15",
+      "last_reviewed": "2026-12-05",
       "last_outcome": "changed",
-      "note": "WDH overdose response page moved to /opioid/opioid-overdose-response/ (old url 404s). Community Naloxone Resource Map is gone from their site, even the april press release links to the dead page, so dropped the map claims",
-      "reviews": 3,
+      "note": "SF0074 read myself: 2x per 12 months, 2nd needs treatment, scope right; dropped 'new law'; NEXT mail is injectable/expired",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-19",
@@ -1218,6 +1238,11 @@
           "date": "2026-10-15",
           "outcome": "changed",
           "note": "WDH overdose response page moved to /opioid/opioid-overdose-response/ (old url 404s). Community Naloxone Resource Map is gone from their site, even the april press release links to the dead page, so dropped the map claims"
+        },
+        {
+          "date": "2026-12-05",
+          "outcome": "changed",
+          "note": "SF0074 read myself: 2x per 12 months, 2nd needs treatment, scope right; dropped 'new law'; NEXT mail is injectable/expired"
         }
       ]
     }
