@@ -171,6 +171,9 @@ p  { margin: 0 0 1em; }
 [tabindex="-1"]:focus { outline: none; }
 
 /* ===== Header ============================================================ */
+/* keep the Spanish state list clear of the sticky header when jumped to */
+#estados { scroll-margin-top: 88px; }
+
 .site-header {
   position: sticky; top: 0; z-index: 50;
   background: rgba(251,249,245,.85);
@@ -410,12 +413,12 @@ p  { margin: 0 0 1em; }
   display: flex; flex-wrap: wrap; gap: 10px 14px;
 }
 .org-item .cost-tag {
-  flex-shrink: 0;
+  /* long labels wrap instead of squeezing the program name off the row */
+  flex: 0 1 auto; max-width: 45%; text-align: center;
   font-size: .75rem; font-weight: 600;
   color: var(--mint-ink); background: var(--mint);
   border: 1px solid var(--mint-bd);
-  padding: 3px 10px; border-radius: 999px;
-  white-space: nowrap;
+  padding: 3px 10px; border-radius: 14px;
 }
 
 /* Fallback (link-resilience) card: always-present national phone lines */
@@ -781,21 +784,21 @@ p  { margin: 0 0 1em; }
           <span class="step-n">3</span>
           <div>
             <h3>Spray naloxone into one nostril.</h3>
-            <p>Don't test the spray first. Put the nozzle into either nostril and press the plunger firmly. Each device is one dose. If they haven't woken up or aren't breathing normally after 2 to 3 minutes, use a new device. Repeat every 2 to 3 minutes. It is safe to give more. If you have injectable naloxone, inject it into the thigh muscle and follow the same timing.</p>
+            <p>Give one dose now if you haven't already. Don't test the spray first. Put the nozzle into either nostril and press the plunger firmly. Each device is one dose. Go straight to step 4 while it starts to work. If they haven't woken up or aren't breathing normally 2 to 3 minutes after that dose, use a new device. Repeat every 2 to 3 minutes. It is safe to give more. If you have injectable naloxone, inject it into the thigh muscle and follow the same timing.</p>
           </div>
         </li>
         <li>
           <span class="step-n">4</span>
           <div>
-            <h3>Breathe for them if their breathing is slow or stopped.</h3>
-            <p>Lay them on their back and check that their mouth is clear. Tilt their head back, lift their chin, pinch their nose and seal your mouth over theirs. Give 2 breaths, then 1 breath every 5 seconds. Their chest should rise. Keep going until they breathe on their own or help arrives. If they aren't breathing and you know CPR, do CPR with breaths. If you don't, the 911 dispatcher can talk you through it.</p>
+            <h3>Help them breathe right away.</h3>
+            <p>Don't wait for the naloxone to work. Lay them on their back. If they aren't breathing or are only gasping, start CPR: push hard and fast in the middle of their chest, and add breaths if you know how. The 911 dispatcher can talk you through it. If they are breathing, but slowly, give rescue breaths. Check that their mouth is clear, tilt their head back, lift their chin, pinch their nose and seal your mouth over theirs. Give 2 breaths, then 1 breath every 5 seconds. Their chest should rise. Keep going until they are breathing normally or help arrives.</p>
           </div>
         </li>
         <li>
           <span class="step-n">5</span>
           <div>
             <h3>Roll them onto their side and stay.</h3>
-            <p>Do this once they are breathing on their own, or if you have to step away. Bend their top knee and turn their face to the side. Stay even if they wake up. Naloxone wears off in 30 to 90 minutes, and some opioids last longer, so the overdose can come back. If they get very sleepy or their breathing slows again, give another dose and start breaths again.</p>
+            <p>Do this once they are breathing normally on their own, or if you have to step away. Bend their top knee and turn their face to the side. Stay even if they wake up. Naloxone wears off in 30 to 90 minutes, and some opioids last longer, so the overdose can come back. If they get very sleepy or their breathing slows again, give another dose and go back to step 4.</p>
           </div>
         </li>
       </ol>
