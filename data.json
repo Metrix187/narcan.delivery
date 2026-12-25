@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-08T05:12:59.077Z",
+  "generated_at": "2026-12-25T05:34:01.721Z",
   "source": "https://narcan.delivery",
   "license": "Public domain (CC0). Attribution appreciated.",
   "count": 50,
@@ -19,7 +19,7 @@
         "pharmacies": {
           "mechanism": "Statewide standing order.",
           "medicaid_coverage_notes": "Medicaid covers it; copay is $0.65-$3.90, $0 if under 18, pregnant, or in a nursing home.",
-          "typical_cost": "OTC ~$45-65"
+          "typical_cost": "OTC ~$35-50"
         },
         "community_programs": [
           {
@@ -63,7 +63,7 @@
     {
       "state": "Alaska",
       "abbreviation": "AK",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Pharmacist Independent Prescribing",
         "good_samaritan_overdose_immunity": {
@@ -75,7 +75,7 @@
         "pharmacies": {
           "mechanism": "Pharmacists prescribe independently.",
           "medicaid_coverage_notes": "Covered. Adult copay is $0.50 if the drug costs $50 or less, $3.50 if more; kids exempt.",
-          "typical_cost": "OTC ~$45-65"
+          "typical_cost": "OTC ~$35-50"
         },
         "community_programs": [
           {
@@ -113,7 +113,7 @@
     {
       "state": "Arizona",
       "abbreviation": "AZ",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide Standing Order",
         "good_samaritan_overdose_immunity": {
@@ -125,7 +125,7 @@
         "pharmacies": {
           "mechanism": "Dispense under standing order.",
           "medicaid_coverage_notes": "AHCCCS covers (no copay).",
-          "typical_cost": "OTC ~$45-65"
+          "typical_cost": "OTC ~$35-50"
         },
         "community_programs": [
           {
@@ -143,7 +143,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/arizona"
           }
         ]
@@ -165,7 +165,7 @@
     {
       "state": "Arkansas",
       "abbreviation": "AR",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide Protocol",
         "good_samaritan_overdose_immunity": {
@@ -177,7 +177,7 @@
         "pharmacies": {
           "mechanism": "Pharmacists initiate therapy under protocol.",
           "medicaid_coverage_notes": "Medicaid covers.",
-          "typical_cost": "OTC ~$45-65"
+          "typical_cost": "OTC ~$35-50"
         },
         "community_programs": [
           {
@@ -208,7 +208,7 @@
     {
       "state": "California",
       "abbreviation": "CA",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Pharmacist Furnishing Protocol",
         "good_samaritan_overdose_immunity": {
@@ -220,7 +220,7 @@
         "pharmacies": {
           "mechanism": "Pharmacists furnish under protocol.",
           "medicaid_coverage_notes": "Medi-Cal covers ($0 copay).",
-          "typical_cost": "CalRx $19/twin-pack direct; retail OTC ~$45-65"
+          "typical_cost": "CalRx $17.50/twin-pack + shipping; retail OTC ~$35-50"
         },
         "community_programs": [
           {
@@ -242,14 +242,14 @@
           },
           {
             "name": "CalRx Naloxone",
-            "cost": "$19 per twin-pack",
+            "cost": "$17.50 per twin-pack + shipping",
             "website": "https://calrxnaloxone.com"
           }
         ]
       },
       "practical_guidance": {
         "how_to_get_naloxone_quickly": "Pharmacy (ask for furnishing) or County Health Dept.",
-        "barriers_and_workarounds": "Cost is rarely the blocker here: CalRx ships a twin-pack for $19. NEXT Distro does not mail inside San Francisco."
+        "barriers_and_workarounds": "Cost is rarely the blocker here: CalRx ships a twin-pack for $17.50 plus shipping. NEXT Distro does not mail inside San Francisco."
       },
       "sources": [
         "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11376.5",
@@ -257,6 +257,7 @@
         "https://www.dhcs.ca.gov/individuals/naloxone-distribution-project/",
         "https://californiaopioidresponse.org/matproject/naloxone-distribution-project/",
         "https://calrx.ca.gov/get-naloxone/",
+        "https://calrxnaloxone.com/",
         "https://nextdistro.org/california"
       ]
     },
@@ -595,7 +596,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/idaho"
           }
         ]
@@ -643,7 +644,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/illinois"
           },
           {
@@ -719,7 +720,7 @@
     {
       "state": "Iowa",
       "abbreviation": "IA",
-      "last_updated": "2026-10-15",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -743,7 +744,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/iowa"
           }
         ]
@@ -1072,7 +1073,7 @@
     {
       "state": "Minnesota",
       "abbreviation": "MN",
-      "last_updated": "2026-08-02",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide protocol",
         "good_samaritan_overdose_immunity": {
@@ -1309,7 +1310,7 @@
     {
       "state": "Nevada",
       "abbreviation": "NV",
-      "last_updated": "2026-09-08",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -1377,7 +1378,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/newhampshire"
           }
         ]
@@ -1469,7 +1470,7 @@
           },
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/newmexico"
           }
         ]
@@ -1487,7 +1488,7 @@
     {
       "state": "New York",
       "abbreviation": "NY",
-      "last_updated": "2026-09-08",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -1622,7 +1623,7 @@
     {
       "state": "Ohio",
       "abbreviation": "OH",
-      "last_updated": "2026-09-08",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "No prescription needed (pharmacy protocol)",
         "good_samaritan_overdose_immunity": {
@@ -1671,7 +1672,7 @@
     {
       "state": "Oklahoma",
       "abbreviation": "OK",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Pharmacist prescriptive authority",
         "good_samaritan_overdose_immunity": {
@@ -1688,7 +1689,7 @@
         "community_programs": [
           {
             "name": "OK I'm Ready",
-            "services": "Free mail-order naloxone, plus a locator map (fentanyl test strips are no longer mailed, but sold OTC)",
+            "services": "Free mail-order naloxone (shipping delayed as of Dec 2026), plus a list of pick-up locations (fentanyl test strips are no longer mailed, but sold OTC)",
             "website": "https://okimready.org/overdose/"
           },
           {
@@ -1705,11 +1706,12 @@
         ]
       },
       "practical_guidance": {
-        "how_to_get_naloxone_quickly": "The state's naloxone vending machines are gone (canceled late 2024); a handful of communities run their own now. Order free Narcan by mail at https://okimready.org (test strips no longer mailed) or https://nextdistro.org/oklahoma",
-        "barriers_and_workarounds": "Victim not protected by Good Samaritan law; mail order is now the main free channel."
+        "how_to_get_naloxone_quickly": "The state's naloxone vending machines are gone (canceled late 2024); a handful of communities run their own now. Order free Narcan by mail at https://okimready.org (test strips no longer mailed) or https://nextdistro.org/oklahoma. OK I'm Ready mail is delayed right now, so if you need it soon use their pick-up locations or a pharmacy.",
+        "barriers_and_workarounds": "Victim not protected by Good Samaritan law; mail order is the main free channel, but OK I'm Ready shipping is delayed with no restart date."
       },
       "sources": [
         "https://okimready.org/",
+        "https://okimready.org/overdose/",
         "https://nextdistro.org/oklahoma",
         "https://oklahoma.gov/health/health-education/injury-prevention-service/drug-overdose/opioid-overdose/naloxone.html"
       ]
@@ -1717,7 +1719,7 @@
     {
       "state": "Oregon",
       "abbreviation": "OR",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Pharmacist prescribing",
         "good_samaritan_overdose_immunity": {
@@ -1734,7 +1736,7 @@
         "community_programs": [
           {
             "name": "Save Lives Oregon",
-            "services": "Free supplies",
+            "services": "Free naloxone and supplies for eligible organizations (not individuals)",
             "website": "https://www.savelivesoregon.org"
           },
           {
@@ -1745,6 +1747,11 @@
         ],
         "mail_based_programs": [
           {
+            "name": "Just in Case Oregon",
+            "cost": "Free",
+            "website": "https://justincaseoregon.org/"
+          },
+          {
             "name": "NEXT Distro / Project RED",
             "cost": "Free",
             "website": "https://nextdistro.org/oregon"
@@ -1752,18 +1759,21 @@
         ]
       },
       "practical_guidance": {
-        "how_to_get_naloxone_quickly": "Pharmacy (OHP free) or County Health.",
-        "barriers_and_workarounds": "Cost if uninsured; use county health."
+        "how_to_get_naloxone_quickly": "Order it free by mail at justincaseoregon.org (no ID or insurance needed), or get it at a pharmacy (OHP free) or county health.",
+        "barriers_and_workarounds": "Cost if uninsured; Just in Case Oregon mails it free anywhere in the state."
       },
       "sources": [
         "https://www.savelivesoregon.org/",
-        "https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/reverseoverdose.aspx"
+        "https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/reverseoverdose.aspx",
+        "https://justincaseoregon.org/",
+        "https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/get-help.aspx",
+        "https://www.oregon.gov/oha/ph/preventionwellness/substanceuse/opioids/pages/partner-resources.aspx"
       ]
     },
     {
       "state": "Pennsylvania",
       "abbreviation": "PA",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -1806,7 +1816,7 @@
     {
       "state": "Rhode Island",
       "abbreviation": "RI",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Collaborative practice agreement",
         "good_samaritan_overdose_immunity": {
@@ -1830,6 +1840,11 @@
         ],
         "mail_based_programs": [
           {
+            "name": "Prevent Overdose RI",
+            "cost": "Free",
+            "website": "https://preventoverdoseri.org/get-naloxone/"
+          },
+          {
             "name": "URI Community First Responder",
             "cost": "Free",
             "website": "https://web.uri.edu/pharmacy/community-first-responder-program/"
@@ -1837,7 +1852,7 @@
         ]
       },
       "practical_guidance": {
-        "how_to_get_naloxone_quickly": "Pharmacy or URI Mail Program.",
+        "how_to_get_naloxone_quickly": "Pharmacy, or free by mail from Prevent Overdose RI or the URI program.",
         "barriers_and_workarounds": "Excellent access state."
       },
       "sources": [
@@ -1849,7 +1864,7 @@
     {
       "state": "South Carolina",
       "abbreviation": "SC",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Joint protocol",
         "good_samaritan_overdose_immunity": {
@@ -1873,7 +1888,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/southcarolina"
           }
         ]
@@ -1891,12 +1906,12 @@
     {
       "state": "South Dakota",
       "abbreviation": "SD",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
           "exists": true,
-          "scope": "Protects caller and self-reporters from possession/use charges if they stay and cooperate, but only once per person, ever (SDCL 34-20A-113)."
+          "scope": "Caller (if they stay and cooperate) and the person overdosing (no matter who called) are immune from possession/use charges, but only for evidence found because of the call, and only once per person, ever (SDCL 34-20A-110, -111, -113)."
         }
       },
       "access_channels": {
@@ -1921,7 +1936,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/southdakota"
           }
         ]
@@ -1940,7 +1955,7 @@
     {
       "state": "Tennessee",
       "abbreviation": "TN",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -1975,8 +1990,8 @@
         ]
       },
       "practical_guidance": {
-        "how_to_get_naloxone_quickly": "Pharmacy (no Rx) or a Regional Overdose Prevention Specialist (ROPS). NEXT Distro mail is running again too.",
-        "barriers_and_workarounds": "Rural access is the main gap; ROPS, pharmacies, and mail order all work now."
+        "how_to_get_naloxone_quickly": "Pharmacy (no Rx) or a Regional Overdose Prevention Specialist (ROPS). NEXT Distro mails it free through Hellbender Harm Reduction.",
+        "barriers_and_workarounds": "Rural access is the main gap; ROPS, pharmacies, and mail order all help."
       },
       "sources": [
         "https://www.tn.gov/behavioral-health/substance-abuse-services/prevention/rops.html",
@@ -1988,7 +2003,7 @@
     {
       "state": "Texas",
       "abbreviation": "TX",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -2036,7 +2051,7 @@
     {
       "state": "Utah",
       "abbreviation": "UT",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -2078,7 +2093,7 @@
     {
       "state": "Vermont",
       "abbreviation": "VT",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -2126,7 +2141,7 @@
     {
       "state": "Virginia",
       "abbreviation": "VA",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -2180,7 +2195,7 @@
     {
       "state": "Washington",
       "abbreviation": "WA",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -2196,9 +2211,9 @@
         },
         "community_programs": [
           {
-            "name": "Stop Overdose WA",
-            "services": "Statewide resources",
-            "website": "https://stopoverdose.org/"
+            "name": "WA DOH Naloxone Finder",
+            "services": "Map of free naloxone sites: syringe programs, vending boxes, mobile delivery, health departments",
+            "website": "https://doh.wa.gov/you-and-your-family/drug-user-health/naloxone-finder"
           }
         ],
         "mail_based_programs": [
@@ -2210,19 +2225,19 @@
         ]
       },
       "practical_guidance": {
-        "how_to_get_naloxone_quickly": "Free naloxone by mail from People's Harm Reduction Alliance (phra.org/naloxone), a pharmacy (no Rx), or find a site at stopoverdose.org.",
-        "barriers_and_workarounds": "State mail program is robust."
+        "how_to_get_naloxone_quickly": "Free naloxone by mail from People's Harm Reduction Alliance (phra.org/naloxone), a pharmacy (no Rx), or find a free site on the state's naloxone finder.",
+        "barriers_and_workarounds": "Free mail program (PHRA) is robust."
       },
       "sources": [
         "https://doh.wa.gov/you-and-your-family/drug-user-health/overdose-education-naloxone-distribution",
-        "https://stopoverdose.org/find-naloxone-near-me-washington-state/",
+        "https://doh.wa.gov/you-and-your-family/drug-user-health/naloxone-finder",
         "https://app.leg.wa.gov/rcw/default.aspx?cite=69.50.315"
       ]
     },
     {
       "state": "West Virginia",
       "abbreviation": "WV",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
@@ -2251,7 +2266,7 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/westvirginia"
           }
         ]
@@ -2269,12 +2284,12 @@
     {
       "state": "Wisconsin",
       "abbreviation": "WI",
-      "last_updated": "2026-09-12",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Statewide standing order",
         "good_samaritan_overdose_immunity": {
           "exists": true,
-          "scope": "Wis. Stat. 961.443: immunity from possession/paraphernalia prosecution for the caller who seeks help, but not for the person who overdosed, and it doesn't cover probation or parole revocation. A bill to expand this (restore victim protection) is pending in the legislature."
+          "scope": "Wis. Stat. 961.443: immunity from possession/paraphernalia prosecution for the caller who seeks help, but not for the person who overdosed, and it doesn't cover probation or parole revocation."
         }
       },
       "access_channels": {
@@ -2317,7 +2332,7 @@
     {
       "state": "Wyoming",
       "abbreviation": "WY",
-      "last_updated": "2026-10-15",
+      "last_updated": "2026-12-05",
       "legal_framework": {
         "naloxone_legal_status": "Pharmacist prescriptive authority",
         "good_samaritan_overdose_immunity": {
@@ -2341,14 +2356,14 @@
         "mail_based_programs": [
           {
             "name": "NEXT Distro",
-            "cost": "Free",
+            "cost": "Free (injectable or expired Narcan)",
             "website": "https://nextdistro.org/wyoming"
           }
         ]
       },
       "practical_guidance": {
-        "how_to_get_naloxone_quickly": "Any pharmacy sells NARCAN OTC, or order it free by mail from NEXT Distro. Businesses and organizations can get free state-supplied NARCAN through WDH (health.wyo.gov opioid overdose response page).",
-        "barriers_and_workarounds": "Rural; new law improves safety."
+        "how_to_get_naloxone_quickly": "Any pharmacy sells NARCAN OTC, or order free injectable naloxone (or expired NARCAN) by mail from NEXT Distro. Businesses and organizations can get free state-supplied NARCAN through WDH (health.wyo.gov opioid overdose response page).",
+        "barriers_and_workarounds": "Rural, so mail and pharmacies matter; the 2025 Good Samaritan law makes calling 911 safer."
       },
       "sources": [
         "https://health.wyo.gov/publichealth/prevention/substanceabuseandsuicide/opioid/opioid-overdose-response/",
