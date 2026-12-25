@@ -3,7 +3,7 @@
 // Keep this file sorted alphabetically by state name.
 
 window.NALOXONE_DATA = [
-  { "state":"Alabama","abbreviation":"AL","last_updated":"2026-12-25",
+  { "state":"Alabama","abbreviation":"AL","last_updated":"2026-09-12",
     "legal_framework":{"naloxone_legal_status":"Prescription/Standing Order/OTC","good_samaritan_overdose_immunity":{"exists":true,"scope":"Caller only, not the person overdosing: immunity from misdemeanor drug charges (DUI excluded) if you call in good faith believing you are first, give your real name, and stay until help arrives."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Medicaid covers it; copay is $0.65-$3.90, $0 if under 18, pregnant, or in a nursing home.","typical_cost":"OTC ~$45-65"},
@@ -18,7 +18,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Fastest: Pharmacy (Standing Order/OTC) or Jefferson County Health Dept.","barriers_and_workarounds":"Rural access limited; cost for uninsured. Use mail programs."},
     "sources":["https://www.alabamapublichealth.gov/pharmacy/opioid-reversal.html","https://www.alabamapublichealth.gov/montgomery/contact.html","https://www.alabamapublichealth.gov/elmore/contact.html","https://www.alabamapublichealth.gov/pharmacy/assets/hb208.pdf","https://mh.alabama.gov/faq/standing-order-for-naloxone/","https://www.jcdh.org/SitePages/Programs-Services/CommunityHealth/SubstanceUseandAddiction/NaloxoneFentanylTraining.aspx","https://nextdistro.org/alnarcan"]
   },
-  { "state":"Alaska","abbreviation":"AK","last_updated":"2026-12-25",
+  { "state":"Alaska","abbreviation":"AK","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist Independent Prescribing","good_samaritan_overdose_immunity":{"exists":true,"scope":"Good-faith callers are protected from certain drug charges if they stay until help arrives and cooperate, including giving ID. A person overdosing who seeks medical help is protected too, without those conditions. Only the drug offenses listed in the law are covered."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Pharmacists prescribe independently.","medicaid_coverage_notes":"Covered. Adult copay is $0.50 if the drug costs $50 or less, $3.50 if more; kids exempt.","typical_cost":"OTC ~$45-65"},
@@ -82,7 +82,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy standing order or Harm Reduction Action Center.","barriers_and_workarounds":"Rural access limited; use mail programs."},
     "sources":["https://colorado.public.law/statutes/crs_18-1-711","https://colorado.public.law/statutes/crs_18-1-712","https://cdphe.colorado.gov/overdose-prevention/naloxone-standing-orders","https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Community-Behavioral-Health/Behavioral-Health-Support/Behavioral-Health-Initiatives/Overdose-Prevention/Overdose-Prevention-Resources-Training","https://www.harmreductionactioncenter.org","https://www.denverhealth.org/news/2025/01/denver-health-introduces-naloxone-vending-machine","https://naloxoneproject.com","https://nextdistro.org/colorado"]
   },
-  { "state":"Connecticut","abbreviation":"CT","last_updated":"2026-12-25",
+  { "state":"Connecticut","abbreviation":"CT","last_updated":"2026-08-01",
     "legal_framework":{"naloxone_legal_status":"Pharmacist Prescribing Protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects caller, victim, and self-reporter from drug/paraphernalia arrest when seeking help in good faith; doesn't cover unrelated charges or an active warrant/search."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Certified pharmacists prescribe.","medicaid_coverage_notes":"Covered (HUSKY).","typical_cost":"OTC ~$45"},
@@ -172,7 +172,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"OptIN.in.gov locator or NaloxBoxes.","barriers_and_workarounds":"Rural access; check NaloxBox locations."},
     "sources":["https://www.overdoselifeline.org/naloxone-indiana-distribution/","https://optin.in.gov","https://www.in.gov/health/overdose-prevention/naloxone/","https://codes.findlaw.com/in/title-16-health/in-code-sect-16-42-27-2/","https://www.in.gov/health/overdose-prevention/files/Aarons-Law-Primer.pdf"]
   },
-  { "state":"Iowa","abbreviation":"IA","last_updated":"2026-12-25",
+  { "state":"Iowa","abbreviation":"IA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects the first person to report and the person overdosing from possession, paraphernalia, and not-for-profit sharing charges based on evidence found because of the call. The reporter must give their name and contact info, stay, and cooperate. Each person can use it only once. Other crimes are not covered."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -252,7 +252,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Pharmacy or NEXT Distro.","barriers_and_workarounds":"Rural access; mail order is key."},
     "sources":["https://www.michigan.gov/opioids","https://nextdistro.org/michigan","https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2026/03/05/naloxone"]
   },
-  { "state":"Minnesota","abbreviation":"MN","last_updated":"2026-12-25",
+  { "state":"Minnesota","abbreviation":"MN","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"Steve's Law: protects the caller from certain possession, sharing, and use charges, and the person overdosing from certain possession and paraphernalia charges. The caller must give their name and contact info, stay until help arrives, and cooperate. The person overdosing does not have to meet those conditions. Other crimes are not covered."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Protocol.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -285,7 +285,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"GetMissouriNaloxone.com (free mail) or any pharmacy.","barriers_and_workarounds":"Rural stigma; mail order recommended."},
     "sources":["https://getmissourinaloxone.com/","https://nextdistro.org/missouri","https://time2actmissouri.com/naloxone","https://pr.mo.gov/pharmacists-naloxone.asp","https://revisor.mo.gov/main/OneSection.aspx?section=195.205"]
   },
-  { "state":"Montana","abbreviation":"MT","last_updated":"2026-12-25",
+  { "state":"Montana","abbreviation":"MT","last_updated":"2026-11-08",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects good-faith callers and the person overdosing from certain drug charges listed in the law, when the evidence was found because someone sought medical help. Probation, parole, or pretrial release cannot be revoked for it either. Other crimes are not covered."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
@@ -494,7 +494,7 @@ window.NALOXONE_DATA = [
     "practical_guidance":{"how_to_get_naloxone_quickly":"Order a free kit (no training needed) from VADIC at vthelplink.org, complete the UVM Community First Responder training for a mailed kit, or ask any pharmacy.","barriers_and_workarounds":"Strong laws aid access."},
     "sources":["https://www.healthvermont.gov/alcohol-drugs/overdose-response/respond-overdose","https://www.uvm.edu/extension/community-first-responder-program","https://vadic.vthelplink.org/overdose-prevention-kit.html","https://legislature.vermont.gov/statutes/section/18/084/04254"]
   },
-  { "state":"Virginia","abbreviation":"VA","last_updated":"2026-12-25",
+  { "state":"Virginia","abbreviation":"VA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide standing order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Good-faith callers, the person overdosing, and people giving care while someone else seeks help cannot be arrested or prosecuted for possession, paraphernalia, or public intoxication found because of it. You must stay until police respond and identify yourself to the officer. Bail, probation, or parole cannot be revoked for it. Does not apply during a lawful search or arrest, or to offenses the law does not list, such as distribution."}},
     "access_channels":{
       "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Covered.","typical_cost":"OTC ~$45"},
