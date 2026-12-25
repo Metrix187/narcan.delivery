@@ -70,13 +70,13 @@ window.NALOXONE_ES = {
   },
   "NM": {
     "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "Protege a quien llama y a la persona con la sobredosis de cargos por posesión.",
+    "gs_scope": "Protege a quien llama y a la persona con la sobredosis del arresto y de cargos por posesión de drogas y parafernalia, y por violar la libertad vigilada, la libertad condicional o una orden de restricción, si la evidencia surgió de la llamada de ayuda. No cubre la venta.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente estatal.",
     "medicaid_notes": "Cubierta, sin copago.",
     "typical_cost": "Sin receta, alrededor de $45",
     "how": "Pídela gratis por correo al NMDOH, o consíguela en cualquier farmacia.",
     "barriers": "El acceso en zonas rurales es difícil; el NMDOH envía dos cajas gratis a cualquier dirección.",
-    "community_services": ["Capacitación virtual y kits gratis"]
+    "community_services": ["Capacitación virtual gratis; pide la naloxona al inscribirte y te la envían por correo cuando termines", "Máquinas de naloxona gratis en Albuquerque, Carlsbad, Espanola, Farmington, Hobbs, Las Cruces, Las Vegas, Ruidoso, Santa Fe y Taos"]
   },
   "IL": {
     "naloxone_legal_status": "Orden permanente estatal",
@@ -84,7 +84,7 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Cualquier farmacia puede entregarla bajo la orden permanente estatal.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Consíguela en una farmacia o en las camionetas de CRA (Chicago).",
+    "how": "Consíguela en una farmacia, en las máquinas gratis de 6 estaciones de la CTA, en las camionetas de CRA (Chicago, entre semana) o por correo con Live4Lali.",
     "barriers": "La ley de inmunidad tiene límites de cantidad.",
     "community_services": ["Naloxona gratis y alcance comunitario"]
   },
@@ -96,11 +96,11 @@ window.NALOXONE_ES = {
     "typical_cost": "Sin receta, alrededor de $45",
     "how": "Pídela en una farmacia bajo la orden permanente, o en el Harm Reduction Action Center.",
     "barriers": "El acceso en zonas rurales es limitado; usa los programas por correo.",
-    "community_services": ["Naloxona en las bibliotecas de Denver, en la unidad móvil Wellness Winnie y en los sitios de acceso a jeringas", "Acceso a jeringas y naloxona", "Máquina expendedora gratis las 24 horas, los 7 días, sin identificación; empezó en el campus principal de Denver Health y se está ampliando a más sitios", "Máquinas expendedoras gratis las 24 horas, los 7 días, afuera de 3 estaciones de policía de Denver, sin identificación"]
+    "community_services": ["Naloxona en las bibliotecas de Denver, en la unidad móvil Wellness Winnie y en los sitios de acceso a jeringas", "Acceso a jeringas y naloxona", "Máquina expendedora gratis las 24 horas, los 7 días, afuera del Pavilion K en el campus principal de Denver Health; usa el código que aparece en la máquina", "Máquinas expendedoras gratis las 24 horas, los 7 días, afuera de 3 estaciones de policía de Denver, sin identificación"]
   },
   "NJ": {
     "naloxone_legal_status": "Orden permanente / Naloxone365",
-    "gs_scope": "Inmunidad por uso o posesión simple.",
+    "gs_scope": "Protege a quien llama y a la persona con la sobredosis del arresto y de cargos por uso, posesión y parafernalia de drogas descubiertos a raíz de la llamada, y de perder la libertad condicional o vigilada solo por eso. No cubre la venta ni otros delitos.",
     "pharmacy_mechanism": "Orden permanente y el programa Naloxone365.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Gratis (Naloxone365)",
@@ -110,7 +110,7 @@ window.NALOXONE_ES = {
   },
   "GA": {
     "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "Protege a quien llama y a la víctima de cargos por posesión de pequeñas cantidades y parafernalia; no cubre el tráfico.",
+    "gs_scope": "Protege a quien llama y a la víctima de cargos por posesión de pequeñas cantidades y parafernalia; no cubre el tráfico. Quien llama debe quedarse y ayudar hasta que llegue el personal médico.",
     "pharmacy_mechanism": "Los farmacéuticos la entregan a cualquier persona.",
     "medicaid_notes": "Cubierta.",
     "typical_cost": "Sin receta, alrededor de $45",
@@ -166,7 +166,7 @@ window.NALOXONE_ES = {
     "typical_cost": "Sin receta, alrededor de $45",
     "how": "Consíguela en la farmacia sin receta, o gratis por correo con You Can o NEXT Distro.",
     "barriers": "Los copagos de los seguros privados; el correo gratis (You Can o NEXT Distro) te los evita.",
-    "community_services": ["Naloxona gratis del estado para que grupos comunitarios la repartan (no para pedidos individuales)"]
+    "community_services": ["Naloxona gratis del estado para que grupos comunitarios la repartan (no para pedidos individuales)", "Mapa estatal de programas locales de naloxona, con horarios y contactos"]
   },
   "VA": {
     "naloxone_legal_status": "Orden permanente estatal",
@@ -184,9 +184,9 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Los farmacéuticos certificados pueden recetarla.",
     "medicaid_notes": "Cubierta (HUSKY).",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Gratis en un sitio de la lista de LiveLOUD, o sin receta en la mayoría de las farmacias.",
+    "how": "Gratis en un sitio de la lista de LiveLOUD, en la Connecticut Harm Reduction Alliance o con tu organización regional de salud conductual (RBHAO). También sin receta en la mayoría de las farmacias.",
     "barriers": "Usa el mapa del DCP (Departamento de Protección al Consumidor) para encontrar farmacéuticos certificados.",
-    "community_services": ["Lista de lugares en todo Connecticut que dan naloxona gratis; llama antes para confirmar el horario y si tienen", "Naloxona gratis y servicios de jeringas en Hartford y New Haven", "Naloxona gratis y capacitación, por región"]
+    "community_services": ["Lista de lugares en todo Connecticut que dan naloxona gratis; llama antes para confirmar el horario y si tienen", "Naloxona gratis y servicios de jeringas en Hartford y New Haven, más alcance móvil", "Naloxona gratis y capacitación, por región"]
   },
   "MD": {
     "naloxone_legal_status": "Orden permanente estatal",
@@ -240,12 +240,12 @@ window.NALOXONE_ES = {
   },
   "KS": {
     "naloxone_legal_status": "Protocolo farmacéutico estatal",
-    "gs_scope": "La SB 419 (2024) da inmunidad ante el enjuiciamiento por posesión o uso a quien llama y a la persona con la sobredosis. Excluye a las personas en libertad condicional, en libertad vigilada o en programas de trabajo externo.",
+    "gs_scope": "Protege a quien llama, a quien ayuda y a la persona con la sobredosis del enjuiciamiento por posesión y por parafernalia de uso personal, si cooperan. Quienes llaman o ayudan también deben dar su nombre completo y quedarse hasta que lleguen la ambulancia y la policía. No cubre cantidades para la venta, violaciones de la libertad condicional o vigilada, ni la ayuda que se pide durante una orden judicial o un registro legal.",
     "pharmacy_mechanism": "Los farmacéuticos la entregan bajo el protocolo estatal.",
     "medicaid_notes": "Cubierta por Medicaid, sin copago.",
     "typical_cost": "Sin receta, alrededor de $45",
     "how": "DCCCA envía kits y tiras reactivas gratis por correo (dccca.org/naloxone), o ve a cualquier farmacia. DCCCA también abastece máquinas expendedoras gratuitas en 8 ciudades.",
-    "barriers": "Poca gente conoce la ley de inmunidad de 2024, y excluye a las personas bajo supervisión.",
+    "barriers": "Poca gente conoce la ley de inmunidad de 2024, y no cubre las violaciones de la libertad condicional o vigilada.",
     "community_services": ["Kits gratis por correo"]
   },
   "UT": {
@@ -274,9 +274,9 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Consíguela en la farmacia o pídela a NEXT Distro.",
+    "how": "Consíguela en tu oficina local de MDHHS (kits gratis), en cualquier farmacia o con NEXT Distro.",
     "barriers": "El acceso en zonas rurales es difícil; el pedido por correo es clave.",
-    "community_services": ["Envíos gratis al por mayor"]
+    "community_services": ["Kits gratis en horario de oficina, hasta agotar existencias", "Envíos gratis al por mayor para organizaciones"]
   },
   "OH": {
     "naloxone_legal_status": "Sin receta (protocolo de farmacia)",
@@ -314,19 +314,19 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Gratis en farmacias participantes (StopODNE); sin receta, alrededor de $45 en otros lugares",
-    "how": "Usa el localizador de StopODNE.com para encontrar NARCAN gratis en farmacias participantes.",
-    "barriers": "En zonas rurales poca gente conoce el programa; usa el mapa de StopODNE.",
+    "how": "Usa el localizador de StopODNE.com para encontrar NARCAN gratis en farmacias participantes. ¿No puedes ir a una? Te envían una caja gratis por correo a cualquier dirección de Nebraska (7 a 10 días hábiles).",
+    "barriers": "En zonas rurales poca gente conoce el programa; usa el mapa de StopODNE o pídela por correo.",
     "community_services": ["Localizador de farmacias gratuitas"]
   },
   "ID": {
     "naloxone_legal_status": "Autoridad de prescripción del farmacéutico",
-    "gs_scope": "Inmunidad real (no solo una defensa) para quien llama y para la persona con la sobredosis. Cubre posesión, uso y parafernalia, no solo la administración de naloxona.",
+    "gs_scope": "A quien llama y a la persona con la sobredosis no los pueden acusar ni enjuiciar por posesión, uso o parafernalia que se descubran a raíz de la llamada. La ley no menciona el arresto, la libertad vigilada ni la libertad condicional, y los demás cargos siguen en pie.",
     "pharmacy_mechanism": "Los farmacéuticos tienen autoridad para recetarla, así que puedes obtenerla directamente en la farmacia.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Consíguela en una farmacia, por correo con NEXT Distro, o con Central District Health (sin cita o por correo, solo en el suroeste de Idaho).",
-    "barriers": "IHRP cerró en 2024; el correo de NEXT Distro o CDH (solo en el suroeste de Idaho) cubren el vacío.",
-    "community_services": ["Naloxona gratis en los puntos sin cita \"Barney Box\" y pedido gratis por correo (cubre los condados de Ada, Boise, Elmore y Valley)"]
+    "how": "Consíguela en una farmacia, por correo con NEXT Distro, con Central District Health (sin cita o por correo, solo en el suroeste de Idaho) o con Panhandle Health District (sin cita, en el norte de Idaho).",
+    "barriers": "IHRP cerró en 2024; el correo de NEXT Distro, CDH (suroeste de Idaho) o Panhandle Health (norte de Idaho) cubren el vacío.",
+    "community_services": ["Naloxona gratis en los puntos sin cita \"Barney Box\" y pedido gratis por correo (cubre los condados de Ada, Boise, Elmore y Valley)", "Narcan gratis en clínicas, farmacias y dos máquinas expendedoras en el norte de Idaho (condados de Kootenai, Shoshone, Bonner, Boundary y Benewah)"]
   },
   "RI": {
     "naloxone_legal_status": "Acuerdo de práctica colaborativa",
@@ -374,9 +374,9 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente.",
     "medicaid_notes": "Cubierta, sin copago.",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Usa el programa estatal por correo (gratis) o ve a una farmacia.",
+    "how": "Usa una máquina expendedora gratis (24 horas, los 7 días), ve a una farmacia o pídela al programa estatal por correo (gratis).",
     "barriers": "El programa por correo requiere una capacitación (un video en línea).",
-    "community_services": ["Naloxona en eventos de capacitación comunitaria, en las Bridge Clinics y en días de distribución en todo el estado; pedidos gratis por correo gracias a una alianza con NEXT Distro."]
+    "community_services": ["Naloxona en eventos de capacitación comunitaria, en las Bridge Clinics y en días de distribución en todo el estado; pedidos gratis por correo gracias a una alianza con NEXT Distro.", "Naloxona y tiras reactivas de fentanilo gratis las 24 horas, los 7 días, en Wilmington, Newark, Dover, Milford y Georgetown; ingresa el código postal que aparece en la máquina"]
   },
   "HI": {
     "naloxone_legal_status": "Autoridad de prescripción del farmacéutico",
@@ -385,7 +385,7 @@ window.NALOXONE_ES = {
     "medicaid_notes": "Cubierta por Medicaid (QUEST).",
     "typical_cost": "Sin receta, alrededor de $45 a $50",
     "how": "Consíguela en una farmacia, en alguna de las cerca de 30 máquinas expendedoras en todo el estado, o con HHHRC (recogida en Oahu, Maui y la Isla de Hawái; envío por correo a Kauai, Lanai y Molokai).",
-    "barriers": "Las islas vecinas están aisladas; usa el pedido por correo.",
+    "barriers": "El correo solo llega a Kauai, Lanai y Molokai. En las demás islas usa una máquina expendedora o un punto de recogida.",
     "community_services": ["Kits gratis", "Distribución en Maui", "Distribución en la Isla de Hawái", "Máquinas expendedoras, eventos semanales y centros de distribución en toda la Isla de Hawái (Hilo, Kohala, Kamuela)"]
   },
   "IA": {
@@ -400,7 +400,7 @@ window.NALOXONE_ES = {
   },
   "KY": {
     "naloxone_legal_status": "Protocolo de farmacia",
-    "gs_scope": "Protege a quien llama y a la persona con la sobredosis de cargos por posesión o parafernalia y, desde 2024, de cargos de homicidio involuntario por muerte relacionada con drogas y de homicidio imprudente, si quien llama se queda hasta que llegue la ayuda. Llamar durante la ejecución de una orden judicial o un registro legal no cuenta como buena fe.",
+    "gs_scope": "Protege a quien llama y a la persona con la sobredosis de cargos por posesión o parafernalia y, desde 2024, de los cargos de homicidio (manslaughter) y tráfico por dar o vender fentanilo que causa una muerte, si quien llama se queda hasta que llegue la ayuda. No cubre otros delitos. Llamar durante la ejecución de una orden judicial o un registro legal no cuenta como buena fe.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo el protocolo de farmacia.",
     "medicaid_notes": "Cubierta por Medicaid; hasta 2 kits cada 30 días.",
     "typical_cost": "Sin receta, alrededor de $45",
@@ -412,16 +412,16 @@ window.NALOXONE_ES = {
     "naloxone_legal_status": "Orden permanente estatal",
     "gs_scope": "Protege a quien llama y a la persona con la sobredosis de cargos por posesión o parafernalia, de violaciones de las condiciones previas al juicio, de libertad vigilada y de libertad condicional, y del decomiso civil de bienes relacionado con el incidente. No cubre otros delitos.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente estatal.",
-    "medicaid_notes": "Cubierta por Medicaid, sin copago.",
+    "medicaid_notes": "Cubierta por Medicaid; gratis o a bajo costo.",
     "typical_cost": "Sin receta, alrededor de $45",
     "how": "Consíguela en una farmacia o por correo con NEXT Distro/Trystereo.",
     "barriers": "Medicaid y los programas gratuitos reducen el costo al mínimo.",
     "community_services": ["Centro estatal de respuesta a opioides"]
   },
   "ME": {
-    "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "Amplia: cubre la mayoría de los delitos cuando buscas ayuda, no solo los cargos de drogas (excluye los delitos violentos y OUI, manejar bajo la influencia).",
-    "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente.",
+    "naloxone_legal_status": "Autoridad de prescripción del farmacéutico",
+    "gs_scope": "Amplia: cubre la mayoría de los delitos cuando buscas ayuda, no solo los cargos de drogas (excluye los delitos violentos y sexuales, los delitos contra menores y OUI, manejar bajo la influencia). Dile al 911 que sospechas una sobredosis.",
+    "pharmacy_mechanism": "Los farmacéuticos pueden recetarla; una orden permanente cubre a los miembros de MaineCare.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
     "how": "Consíguela con Maine Access Points o en una farmacia.",
@@ -434,7 +434,7 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Hay una orden permanente, pero la participación de las farmacias es voluntaria.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Pídela gratis por correo al MSDH (llenas un formulario y ves un video corto), o usa NEXT Distro o MS Harm Reduction.",
+    "how": "Usa NEXT Distro o MS Harm Reduction, o pídela gratis por correo al MSDH (llenas un formulario y ves un video corto). Si el formulario del MSDH no carga, usa NEXT Distro.",
     "barriers": "Es común que las farmacias se nieguen; el pedido por correo es confiable.",
     "community_services": ["Alcance, educación y reparto gratis de naloxona", "Localizador de naloxona gratis a través de los centros regionales de salud mental"]
   },
@@ -444,13 +444,13 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente estatal.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Pídela gratis por correo en GetMissouriNaloxone.com o consíguela en cualquier farmacia.",
+    "how": "Pídela gratis por correo a MoNetwork o consíguela en cualquier farmacia. El formulario de GetMissouriNaloxone.com está cerrado hasta el 4 de enero de 2027.",
     "barriers": "Hay estigma en las zonas rurales; se recomienda el pedido por correo.",
     "community_services": ["Reducción de daños y naloxona por correo en todo el estado"]
   },
   "MT": {
     "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "Protege a quien llama de buena fe y a la persona con la sobredosis de ciertos cargos por drogas que menciona la ley, cuando las pruebas se hallaron porque alguien buscó ayuda médica. Tampoco se puede revocar por eso la libertad condicional (probation o parole) ni la libertad antes del juicio. No cubre otros delitos.",
+    "gs_scope": "Protege a quien llama de buena fe y a la persona con la sobredosis de cargos por posesión y parafernalia cuando la evidencia surgió de la sobredosis o de la llamada de ayuda. Tampoco se puede revocar por eso la libertad condicional (probation o parole) ni la libertad antes del juicio. No cubre la distribución ni otros delitos.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente estatal.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",

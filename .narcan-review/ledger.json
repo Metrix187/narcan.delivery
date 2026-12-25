@@ -148,10 +148,10 @@
     },
     "CO": {
       "state": "Colorado",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "DDPHE page moved + no longer mentions mail order; updated url/services. denver health 303-436-4949 is the appointment line, kept",
-      "reviews": 3,
+      "note": "denver health machine: linked the news page, dropped appointment phone + unsupported no-ID claim. NEXT mails injectable only",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -167,15 +167,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "DDPHE page moved + no longer mentions mail order; updated url/services. denver health 303-436-4949 is the appointment line, kept"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "denver health machine: linked the news page, dropped appointment phone + unsupported no-ID claim. NEXT mails injectable only"
         }
       ]
     },
     "CT": {
       "state": "Connecticut",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "flagged",
-      "note": "ACT rebranded Advancing CT Together, site scrubbed naloxone/syringe refs (EO 14151); 860-922-3173 only on NASEN. CTHRA is NEXT affiliate, candidate replacement",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "flag resolved: ACT's site has zero naloxone, swapped to CTHRA (ghhrc.org, 860-263-8720, on DMHAS list). NASEN still lists ACT",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -191,15 +196,20 @@
           "date": "2026-11-08",
           "outcome": "flagged",
           "note": "ACT rebranded Advancing CT Together, site scrubbed naloxone/syringe refs (EO 14151); 860-922-3173 only on NASEN. CTHRA is NEXT affiliate, candidate replacement"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "flag resolved: ACT's site has zero naloxone, swapped to CTHRA (ghhrc.org, 860-263-8720, on DMHAS list). NASEN still lists ACT"
         }
       ]
     },
     "DE": {
       "state": "Delaware",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "GS scope: 16 Del C 4769(c) covers all below class C felony, not felonies-excluded; added good-faith + medical info conditions",
-      "reviews": 3,
+      "note": "added 5 brandywine/DSAMH vending machines. standing order runs out 12/31/2026, no 2027 one posted yet, recheck jan",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -215,15 +225,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS scope: 16 Del C 4769(c) covers all below class C felony, not felonies-excluded; added good-faith + medical info conditions"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "added 5 brandywine/DSAMH vending machines. standing order runs out 12/31/2026, no 2027 one posted yet, recheck jan"
         }
       ]
     },
     "FL": {
       "state": "Florida",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "changed",
-      "note": "GS scope: 893.21 excludes 893.13(6)(c) >10g; added probation/parole",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "verified",
+      "note": "GS + mail current. couldn't open the actual standing order pdf (old link 404s); 381.887 still backs it. leg.state.fl.us times out",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -239,15 +254,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS scope: 893.21 excludes 893.13(6)(c) >10g; added probation/parole"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "verified",
+          "note": "GS + mail current. couldn't open the actual standing order pdf (old link 404s); 381.887 still backs it. leg.state.fl.us times out"
         }
       ]
     },
     "GA": {
       "state": "Georgia",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "GHRC ships narcan to every county (site), added website; ganaloxone.com is just a google maps redirect, swapped source",
-      "reviews": 3,
+      "note": "mail is georgia overdose prevention, not NEXT. GS needs caller to give care till medics (16-13-5(a)(4)). GHRC form closed till 1/4",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -263,15 +283,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GHRC ships narcan to every county (site), added website; ganaloxone.com is just a google maps redirect, swapped source"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "mail is georgia overdose prevention, not NEXT. GS needs caller to give care till medics (16-13-5(a)(4)). GHRC form closed till 1/4"
         }
       ]
     },
     "HI": {
       "state": "Hawaii",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "GS scope narrowed to possession + probation/parole per HRS 329-43.6. HHHRC mail is Kauai/Lanai/Molokai only, nextdistro page says otherwise",
-      "reviews": 3,
+      "note": "HHHRC mail is kauai/lanai/molokai only, dropped the NEXT link that says otherwise. ~30 machines count still unconfirmed",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -287,6 +312,11 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS scope narrowed to possession + probation/parole per HRS 329-43.6. HHHRC mail is Kauai/Lanai/Molokai only, nextdistro page says otherwise"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "HHHRC mail is kauai/lanai/molokai only, dropped the NEXT link that says otherwise. ~30 machines count still unconfirmed"
         }
       ]
     },
@@ -321,10 +351,10 @@
     },
     "ID": {
       "state": "Idaho",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "all current",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "added panhandle health (north idaho). GS: 37-2739C covers charge/prosecution, silent on arrest + parole",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -340,15 +370,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "all current"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "added panhandle health (north idaho). GS: 37-2739C covers charge/prosecution, silent on arrest + parole"
         }
       ]
     },
     "IL": {
       "state": "Illinois",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "CRA phone -> 773-367-3771 (their contact page); GS added 570/414(e) prior-suspicion carve-out. CRA paused weekend services",
-      "reviews": 3,
+      "note": "added 6 CTA station machines, CRA is weekdays only. standing order reissued, expires 10/31/2027",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -364,15 +399,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "CRA phone -> 773-367-3771 (their contact page); GS added 570/414(e) prior-suspicion carve-out. CRA paused weekend services"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "added 6 CTA station machines, CRA is weekdays only. standing order reissued, expires 10/31/2027"
         }
       ]
     },
     "IN": {
       "state": "Indiana",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "verified",
-      "note": "all current; overdose lifeline page doesn't mention the IDOH partnership clause, left it; optin.in.gov renders no locator to fetch",
-      "reviews": 3,
+      "note": "all current. standing order CSO-26-01 ends 12/31/2026, renewed yearly, recheck jan",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-14",
@@ -388,15 +428,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "all current; overdose lifeline page doesn't mention the IDOH partnership clause, left it; optin.in.gov renders no locator to fetch"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "verified",
+          "note": "all current. standing order CSO-26-01 ends 12/31/2026, renewed yearly, recheck jan"
         }
       ]
     },
     "KS": {
       "state": "Kansas",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "DCCCA 8 vending cities confirmed; GS from secondary sources only (enrolled sb419 pdf unread)",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "NEXT kansas closed till further notice, removed. GS from K.S.A. 22-2312: full name + stay + cooperate, silent on parole. medicaid copay source 403s",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -412,15 +457,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "DCCCA 8 vending cities confirmed; GS from secondary sources only (enrolled sb419 pdf unread)"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "NEXT kansas closed till further notice, removed. GS from K.S.A. 22-2312: full name + stay + cooperate, silent on parole. medicaid copay source 403s"
         }
       ]
     },
     "KY": {
       "state": "Kentucky",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "all current; 'since 2024' on the homicide carve-in not confirmed",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "GS: 218A.133 names only fentanyl death manslaughter/trafficking, not reckless homicide. since 2024 confirmed",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -436,15 +486,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "all current; 'since 2024' on the homicide carve-in not confirmed"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "GS: 218A.133 names only fentanyl death manslaughter/trafficking, not reckless homicide. since 2024 confirmed"
         }
       ]
     },
     "LA": {
       "state": "Louisiana",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "all current; LA Health Hub app reviews paused since 5/2025 (org-facing anyway)",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "medicaid 'no copay' had no support, now free or low cost. standing order reissued for 2027. legis.la.gov was down",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -460,15 +515,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "all current; LA Health Hub app reviews paused since 5/2025 (org-facing anyway)"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "medicaid 'no copay' had no support, now free or low cost. standing order reissued for 2027. legis.la.gov was down"
         }
       ]
     },
     "MA": {
       "state": "Massachusetts",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "CNP is org-only + old phone not on page, dropped phone; GS adds caller/victim + no trafficking per 94C s34A",
-      "reviews": 3,
+      "note": "NEXT has no MA partner (button -> /unaffiliatedstates), so injectable/expired only. added state program locator",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -484,15 +544,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "CNP is org-only + old phone not on page, dropped phone; GS adds caller/victim + no trafficking per 94C s34A"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "NEXT has no MA partner (button -> /unaffiliatedstates), so injectable/expired only. added state program locator"
         }
       ]
     },
     "MD": {
       "state": "Maryland",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "changed",
-      "note": "GS adds probation/parole per CP 1-210(d). $1 medicaid copay only on old sources",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "verified",
+      "note": "$1 copay confirmed in the state standing order doc. order expires 6/30/2027",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -508,15 +573,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS adds probation/parole per CP 1-210(d). $1 medicaid copay only on old sources"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "verified",
+          "note": "$1 copay confirmed in the state standing order doc. order expires 6/30/2027"
         }
       ]
     },
     "ME": {
       "state": "Maine",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "all current; MAP lists 207-319-8284 and -8823, both official",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "pharmacists prescribe (22 MRS 2353), the standing order is mainecare only. GS exclusions widened + say overdose to 911. NEXT injectable only",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -532,15 +602,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "all current; MAP lists 207-319-8284 and -8823, both official"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "pharmacists prescribe (22 MRS 2353), the standing order is mainecare only. GS exclusions widened + say overdose to 911. NEXT injectable only"
         }
       ]
     },
     "MI": {
       "state": "Michigan",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "GS scope now says who's covered (MCL 333.7403(3)). michigan.gov bot-walled",
-      "reviews": 3,
+      "note": "added free kits at local MDHHS offices, portal is orgs only",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -556,6 +631,11 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS scope now says who's covered (MCL 333.7403(3)). michigan.gov bot-walled"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "added free kits at local MDHHS offices, portal is orgs only"
         }
       ]
     },
@@ -590,10 +670,10 @@
     },
     "MO": {
       "state": "Missouri",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "standing order runs 6/3/2026-6/2/2027; all current",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "GetMissouriNaloxone form closed 12/18-1/4. PUT THE HOW LINE BACK after jan 4. standing order to 6/2/2027",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -609,15 +689,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "standing order runs 6/3/2026-6/2/2027; all current"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "GetMissouriNaloxone form closed 12/18-1/4. PUT THE HOW LINE BACK after jan 4. standing order to 6/2/2027"
         }
       ]
     },
     "MS": {
       "state": "Mississippi",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "stand up ms locator shows 13 regions not 14, dropped the count",
-      "reviews": 3,
+      "note": "MSDH mail form 520s (checked in chrome too), NEXT listed first. recheck. standing order expires 3/2/2027",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -633,15 +718,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "stand up ms locator shows 13 regions not 14, dropped the count"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "MSDH mail form 520s (checked in chrome too), NEXT listed first. recheck. standing order expires 3/2/2027"
         }
       ]
     },
     "MT": {
       "state": "Montana",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "OAA phone + savealife mail page confirmed in browser. 2026 standing order lapses 12/31, recheck jan",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "GS narrowed to possession/paraphernalia per 50-32-609. standing order ends 12/31/2026, no 2027 one yet, recheck jan",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -657,15 +747,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "OAA phone + savealife mail page confirmed in browser. 2026 standing order lapses 12/31, recheck jan"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "GS narrowed to possession/paraphernalia per 50-32-609. standing order ends 12/31/2026, no 2027 one yet, recheck jan"
         }
       ]
     },
     "NC": {
       "state": "North Carolina",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "GS: 90-96.2 has no stay-on-scene rule, it's first-caller + name; statute source pdf->html",
-      "reviews": 3,
+      "note": "NEXT/NCHRC mail is injectable only. standing order doesn't expire",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -681,15 +776,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS: 90-96.2 has no stay-on-scene rule, it's first-caller + name; statute source pdf->html"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "NEXT/NCHRC mail is injectable only. standing order doesn't expire"
         }
       ]
     },
     "ND": {
       "state": "North Dakota",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "changed",
-      "note": "GS: no 3-person cap in current 19-03.1-23.4, rewrote from statute; added ndlegis source",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "verified",
+      "note": "all current, medicaid standing order renewed 10/21/2026",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -705,15 +805,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS: no 3-person cap in current 19-03.1-23.4, rewrote from statute; added ndlegis source"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "verified",
+          "note": "all current, medicaid standing order renewed 10/21/2026"
         }
       ]
     },
     "NE": {
       "state": "Nebraska",
-      "last_reviewed": "2026-11-08",
+      "last_reviewed": "2026-12-25",
       "last_outcome": "changed",
-      "note": "GS adds stay + cooperate per 28-472(1)(d)",
-      "reviews": 3,
+      "note": "stopodne now mails 1 free box. NEXT has no NE partner, so injectable/expired only",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -729,15 +834,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS adds stay + cooperate per 28-472(1)(d)"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "stopodne now mails 1 free box. NEXT has no NE partner, so injectable/expired only"
         }
       ]
     },
     "NH": {
       "state": "New Hampshire",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "changed",
-      "note": "GS: RSA 318-B:28-b II and III both bar arrest/prosecution since 2021, self-reporter isn't defense-only",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "verified",
+      "note": "GS + doorway confirmed (chrome). standing order date not found",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -753,15 +863,20 @@
           "date": "2026-11-08",
           "outcome": "changed",
           "note": "GS: RSA 318-B:28-b II and III both bar arrest/prosecution since 2021, self-reporter isn't defense-only"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "verified",
+          "note": "GS + doorway confirmed (chrome). standing order date not found"
         }
       ]
     },
     "NJ": {
       "state": "New Jersey",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "all current",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "GS written out from 2C:35-30/31. naloxone365 running, ~700 pharmacies",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -777,15 +892,20 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "all current"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "GS written out from 2C:35-30/31. naloxone365 running, ~700 pharmacies"
         }
       ]
     },
     "NM": {
       "state": "New Mexico",
-      "last_reviewed": "2026-11-08",
-      "last_outcome": "verified",
-      "note": "all current; CORE page only mentions training, not kits",
-      "reviews": 3,
+      "last_reviewed": "2026-12-25",
+      "last_outcome": "changed",
+      "note": "GS written out from 30-31-27.1. CORE mails naloxone after training, added HCA machines in 10 cities",
+      "reviews": 4,
       "history": [
         {
           "date": "2026-07-18",
@@ -801,6 +921,11 @@
           "date": "2026-11-08",
           "outcome": "verified",
           "note": "all current; CORE page only mentions training, not kits"
+        },
+        {
+          "date": "2026-12-25",
+          "outcome": "changed",
+          "note": "GS written out from 30-31-27.1. CORE mails naloxone after training, added HCA machines in 10 cities"
         }
       ]
     },
