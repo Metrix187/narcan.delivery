@@ -6,7 +6,7 @@ window.NALOXONE_DATA = [
   { "state":"Alabama","abbreviation":"AL","last_updated":"2026-09-12",
     "legal_framework":{"naloxone_legal_status":"Prescription/Standing Order/OTC","good_samaritan_overdose_immunity":{"exists":true,"scope":"Caller only, not the person overdosing: immunity from misdemeanor drug charges (DUI excluded) if you call in good faith believing you are first, give your real name, and stay until help arrives."}},
     "access_channels":{
-      "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Medicaid covers it; copay is $0.65-$3.90, $0 if under 18, pregnant, or in a nursing home.","typical_cost":"OTC ~$45-65"},
+      "pharmacies":{"mechanism":"Statewide standing order.","medicaid_coverage_notes":"Medicaid covers it; copay is $0.65-$3.90, $0 if under 18, pregnant, or in a nursing home.","typical_cost":"OTC ~$35-50"},
       "community_programs":[
         {"name":"Jefferson County Dept. of Health","services":"Free naloxone kits and fentanyl test strips","website":"https://www.jcdh.org","phone":"205-933-9110"},
         {"name":"Alabama Dept. of Mental Health","services":"Free naloxone mailed after a short online training; statewide coordination","website":"https://mh.alabama.gov/faq/standing-order-for-naloxone/"},
@@ -20,7 +20,7 @@ window.NALOXONE_DATA = [
   { "state":"Alaska","abbreviation":"AK","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist Independent Prescribing","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects the caller and the overdosing person from prosecution for simple drug possession, but only if the caller stays at the scene and cooperates, including giving ID. Does not cover other charges."}},
     "access_channels":{
-      "pharmacies":{"mechanism":"Pharmacists prescribe independently.","medicaid_coverage_notes":"Covered. Adult copay is $0.50 if the drug costs $50 or less, $3.50 if more; kids exempt.","typical_cost":"OTC ~$45-65"},
+      "pharmacies":{"mechanism":"Pharmacists prescribe independently.","medicaid_coverage_notes":"Covered. Adult copay is $0.50 if the drug costs $50 or less, $3.50 if more; kids exempt.","typical_cost":"OTC ~$35-50"},
       "community_programs":[
         {"name":"Project HOPE","services":"Free kits through Overdose Response Programs","website":"https://health.alaska.gov/en/services/project-hope-get-naloxone/"},
         {"name":"ANTHC Community Health Vending Machines","services":"Free Narcan plus fentanyl and xylazine test strips, no ID or paperwork needed; machines in Seward, Juneau, and other Alaska communities","website":"https://anthc.org/chvm/"}
@@ -33,7 +33,7 @@ window.NALOXONE_DATA = [
   { "state":"Arizona","abbreviation":"AZ","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide Standing Order","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects both the caller and the overdose victim from possession, use, and drug paraphernalia charges (A.R.S. 13-3423); does not cover sale or other offenses."}},
     "access_channels":{
-      "pharmacies":{"mechanism":"Dispense under standing order.","medicaid_coverage_notes":"AHCCCS covers (no copay).","typical_cost":"OTC ~$45-65"},
+      "pharmacies":{"mechanism":"Dispense under standing order.","medicaid_coverage_notes":"AHCCCS covers (no copay).","typical_cost":"OTC ~$35-50"},
       "community_programs":[
         {"name":"Arizona Dept. of Health Services","services":"Provides free naloxone to community organizations","website":"https://www.azdhs.gov/opioid/"},
         {"name":"Sonoran Prevention Works","services":"Free naloxone by mail for Arizona residents who do not live near an SPW outreach site, plus in-person outreach in 7 counties","website":"https://spwaz.org/get-supplies/","phone":"480-442-7086"}
@@ -46,7 +46,7 @@ window.NALOXONE_DATA = [
   { "state":"Arkansas","abbreviation":"AR","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Statewide Protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"Protects both the caller and the overdosing person who seek help in good faith; immunity from arrest and simple-possession charges."}},
     "access_channels":{
-      "pharmacies":{"mechanism":"Pharmacists initiate therapy under protocol.","medicaid_coverage_notes":"Medicaid covers.","typical_cost":"OTC ~$45-65"},
+      "pharmacies":{"mechanism":"Pharmacists initiate therapy under protocol.","medicaid_coverage_notes":"Medicaid covers.","typical_cost":"OTC ~$35-50"},
       "community_programs":[{"name":"ARORP / ReviveAR (formerly Narcansas)","services":"Naloxone locator + overdose response help via the ReviveAR app","website":"https://www.arorp.org/revivear-app/"}],
       "mail_based_programs":[{"name":"NEXT Distro / Northwest Arkansas Harm Reduction","cost":"Free","website":"https://nextdistro.org/arkansas"}]
     },
@@ -56,7 +56,7 @@ window.NALOXONE_DATA = [
   { "state":"California","abbreviation":"CA","last_updated":"2026-12-05",
     "legal_framework":{"naloxone_legal_status":"Pharmacist Furnishing Protocol","good_samaritan_overdose_immunity":{"exists":true,"scope":"HSC 11376.5: caller and victim are immune from under-the-influence and personal-use possession/paraphernalia charges. Not sales, not DUI. Giving naloxone is separately protected (Civil Code 1714.22)."}},
     "access_channels":{
-      "pharmacies":{"mechanism":"Pharmacists furnish under protocol.","medicaid_coverage_notes":"Medi-Cal covers ($0 copay).","typical_cost":"CalRx $17.50/twin-pack + shipping; retail OTC ~$45-65"},
+      "pharmacies":{"mechanism":"Pharmacists furnish under protocol.","medicaid_coverage_notes":"Medi-Cal covers ($0 copay).","typical_cost":"CalRx $17.50/twin-pack + shipping; retail OTC ~$35-50"},
       "community_programs":[
         {"name":"DHCS Naloxone Distribution Project","services":"Free bulk naloxone for qualifying organizations","website":"https://californiaopioidresponse.org"},
         {"name":"Santa Barbara County Opioid Safety Coalition","services":"Local distribution and training","website":"https://opioidsafetysb.org"}

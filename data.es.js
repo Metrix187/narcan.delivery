@@ -23,7 +23,7 @@ window.NALOXONE_ES = {
     "gs_scope": "HSC 11376.5: quien llama y la persona con la sobredosis tienen inmunidad ante cargos por estar bajo la influencia y por posesión o parafernalia para uso personal. No cubre la venta ni manejar bajo la influencia (DUI). Dar naloxona está protegido por separado (Civil Code 1714.22).",
     "pharmacy_mechanism": "Los farmacéuticos la entregan bajo el protocolo.",
     "medicaid_notes": "Medi-Cal la cubre (copago de $0).",
-    "typical_cost": "CalRx: $17.50 por paquete doble más envío; sin receta en tiendas, alrededor de $45 a $65",
+    "typical_cost": "CalRx: $17.50 por paquete doble más envío; sin receta en tiendas, alrededor de $35 a $50",
     "how": "Pídela en una farmacia (pide que te la suministren bajo el protocolo) o en el departamento de salud de tu condado.",
     "barriers": "Aquí el costo casi nunca es el obstáculo: CalRx envía un paquete doble por $17.50 más envío. NEXT Distro no hace envíos dentro de San Francisco.",
     "community_services": ["Naloxona gratis al por mayor para organizaciones que califiquen", "Distribución local y capacitación"]
@@ -33,7 +33,7 @@ window.NALOXONE_ES = {
     "gs_scope": "Protege a quien llama y a la persona con la sobredosis de cargos por posesión, consumo y parafernalia de drogas (A.R.S. 13-3423). No cubre la venta ni otros delitos.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente.",
     "medicaid_notes": "AHCCCS (Medicaid de Arizona) la cubre sin copago.",
-    "typical_cost": "Sin receta, alrededor de $45 a $65",
+    "typical_cost": "Sin receta, alrededor de $35 a $50",
     "how": "Entra a cualquier farmacia y pídela. No necesitas receta.",
     "barriers": "El costo puede ser un problema si no tienes seguro; usa los programas comunitarios.",
     "community_services": ["Proporciona naloxona gratis a organizaciones comunitarias", "Naloxona gratis por correo para residentes de Arizona que no viven cerca de un sitio de alcance de SPW, más alcance en persona en 7 condados"]
@@ -343,7 +343,7 @@ window.NALOXONE_ES = {
     "gs_scope": "Solo protege a quien llama, no a la persona con la sobredosis: le da inmunidad ante cargos menores (misdemeanor) por drogas, pero no por manejar bajo la influencia (DUI). Aplica si llamas de buena fe creyendo que eres el primero en hacerlo, das tu nombre real y te quedas hasta que llegue la ayuda.",
     "pharmacy_mechanism": "Orden permanente estatal.",
     "medicaid_notes": "Medicaid la cubre. El copago es de $0.65 a $3.90, y $0 si eres menor de 18 años, estás embarazada o vives en un hogar de ancianos.",
-    "typical_cost": "Sin receta, alrededor de $45 a $65",
+    "typical_cost": "Sin receta, alrededor de $35 a $50",
     "how": "Lo más rápido: ve a una farmacia (orden permanente o sin receta) o al Jefferson County Health Dept.",
     "barriers": "El acceso en zonas rurales es limitado, y el costo puede ser un problema si no tienes seguro. Usa los programas por correo.",
     "community_services": ["Kits de naloxona y tiras reactivas de fentanilo gratis", "Naloxona gratis por correo después de una breve capacitación en línea; coordinación estatal", "Kits de naloxona gratis en un quiosco al que puedes llegar sin cita, sin necesidad de identificación ni receta"]
@@ -353,7 +353,7 @@ window.NALOXONE_ES = {
     "gs_scope": "Protege a quien llama y a la persona con la sobredosis del enjuiciamiento por posesión simple de drogas, pero solo si quien llama se queda en el lugar y coopera, lo que incluye mostrar su identificación. No cubre otros cargos.",
     "pharmacy_mechanism": "Los farmacéuticos pueden recetarla por su propia cuenta.",
     "medicaid_notes": "Medicaid la cubre. El copago para adultos es de $0.50 si el medicamento cuesta $50 o menos, y de $3.50 si cuesta más; los niños no pagan copago.",
-    "typical_cost": "Sin receta, alrededor de $45 a $65",
+    "typical_cost": "Sin receta, alrededor de $35 a $50",
     "how": "Pídela en una farmacia o con un socio de Project HOPE.",
     "barriers": "Los pueblos remotos no tienen farmacias, así que ahí dependes de los programas por correo o comunitarios.",
     "community_services": ["Kits gratis mediante los Overdose Response Programs", "Narcan gratis más tiras reactivas de fentanilo y xilacina, sin identificación ni papeleo; hay máquinas en Seward, Juneau y otras comunidades de Alaska"]
@@ -363,7 +363,7 @@ window.NALOXONE_ES = {
     "gs_scope": "Protege a quien llama y a la persona con la sobredosis si buscan ayuda de buena fe: les da inmunidad ante el arresto y ante cargos por posesión simple.",
     "pharmacy_mechanism": "Los farmacéuticos pueden iniciar el tratamiento con naloxona bajo el protocolo.",
     "medicaid_notes": "Medicaid la cubre.",
-    "typical_cost": "Sin receta, alrededor de $45 a $65",
+    "typical_cost": "Sin receta, alrededor de $35 a $50",
     "how": "Pídela en una farmacia bajo el protocolo, o en el departamento de salud de tu condado.",
     "barriers": "El acceso en zonas rurales es limitado; usa NEXT Distro.",
     "community_services": ["Localizador de naloxona y ayuda para responder a una sobredosis a través de la app ReviveAR"]
