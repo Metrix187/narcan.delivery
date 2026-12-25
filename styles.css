@@ -135,6 +135,9 @@ p  { margin: 0 0 1em; }
 [tabindex="-1"]:focus { outline: none; }
 
 /* ===== Header ============================================================ */
+/* keep the Spanish state list clear of the sticky header when jumped to */
+#estados { scroll-margin-top: 88px; }
+
 .site-header {
   position: sticky; top: 0; z-index: 50;
   background: rgba(251,249,245,.85);
@@ -374,12 +377,12 @@ p  { margin: 0 0 1em; }
   display: flex; flex-wrap: wrap; gap: 10px 14px;
 }
 .org-item .cost-tag {
-  flex-shrink: 0;
+  /* long labels wrap instead of squeezing the program name off the row */
+  flex: 0 1 auto; max-width: 45%; text-align: center;
   font-size: .75rem; font-weight: 600;
   color: var(--mint-ink); background: var(--mint);
   border: 1px solid var(--mint-bd);
-  padding: 3px 10px; border-radius: 999px;
-  white-space: nowrap;
+  padding: 3px 10px; border-radius: 14px;
 }
 
 /* Fallback (link-resilience) card: always-present national phone lines */

@@ -1,7 +1,7 @@
 {
   "name": "narcan.delivery",
   "short_name": "narcan",
-  "description": "State-by-state guide to getting naloxone in the United States, plus the four steps to reverse an overdose.",
+  "description": "State-by-state guide to getting naloxone in the United States, plus the five steps to reverse an overdose.",
   "start_url": "/",
   "scope": "/",
   "display": "minimal-ui",

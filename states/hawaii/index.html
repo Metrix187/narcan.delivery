@@ -171,6 +171,9 @@ p  { margin: 0 0 1em; }
 [tabindex="-1"]:focus { outline: none; }
 
 /* ===== Header ============================================================ */
+/* keep the Spanish state list clear of the sticky header when jumped to */
+#estados { scroll-margin-top: 88px; }
+
 .site-header {
   position: sticky; top: 0; z-index: 50;
   background: rgba(251,249,245,.85);
@@ -410,12 +413,12 @@ p  { margin: 0 0 1em; }
   display: flex; flex-wrap: wrap; gap: 10px 14px;
 }
 .org-item .cost-tag {
-  flex-shrink: 0;
+  /* long labels wrap instead of squeezing the program name off the row */
+  flex: 0 1 auto; max-width: 45%; text-align: center;
   font-size: .75rem; font-weight: 600;
   color: var(--mint-ink); background: var(--mint);
   border: 1px solid var(--mint-bd);
-  padding: 3px 10px; border-radius: 999px;
-  white-space: nowrap;
+  padding: 3px 10px; border-radius: 14px;
 }
 
 /* Fallback (link-resilience) card: always-present national phone lines */
@@ -591,8 +594,8 @@ p  { margin: 0 0 1em; }
     {"@type":"Organization","@id":"https://narcan.delivery/#org","name":"narcan.delivery","url":"https://narcan.delivery/"},
     {"@type":"FAQPage","mainEntity":[
       {"@type":"Question","name":"Do I need a prescription to get naloxone?","acceptedAnswer":{"@type":"Answer","text":"No. Naloxone nasal spray (Narcan) is available over the counter at pharmacies across the United States. You do not need a prescription, an ID check, or a reason."}},
-      {"@type":"Question","name":"Is naloxone free?","acceptedAnswer":{"@type":"Answer","text":"It can be. Most state health departments and harm-reduction nonprofits mail it for free. Medicaid covers it in every state, usually with no copay. Over the counter at a pharmacy it typically costs $45–65."}},
-      {"@type":"Question","name":"Will I get in trouble for calling 911?","acceptedAnswer":{"@type":"Answer","text":"Almost always, no. All 50 states now have a Good Samaritan overdose law that protects the person who calls for help from drug-possession charges. Wyoming was the last to enact one, in 2025. The exact protections and limits differ by state, so check yours."}},
+      {"@type":"Question","name":"Is naloxone free?","acceptedAnswer":{"@type":"Answer","text":"It can be. Many harm reduction groups and some health departments give out or mail kits at no charge. What you can get, and whether you have to qualify, depends on your state. Medicaid covers it in every state, usually with no copay. Over the counter at a pharmacy, a two-dose box usually costs about $35 to $50 without insurance."}},
+      {"@type":"Question","name":"Will I get arrested if I call 911?","acceptedAnswer":{"@type":"Answer","text":"It depends on your state, so we can't promise you won't be. Every state has an overdose Good Samaritan law, but they don't all protect the same people or stop the same things. About half clearly protect you from arrest. Others only help after that, with charges or in court. In Indiana, you are covered only if you also give naloxone. In some states, including Alabama, Indiana, Oklahoma and Wisconsin, the law covers the person who helps but not the person who overdosed. Pick your state to see what it covers. Call anyway: without help, an overdose can kill."}},
       {"@type":"Question","name":"Does naloxone work on fentanyl?","acceptedAnswer":{"@type":"Answer","text":"Yes. Naloxone reverses opioid overdoses, including fentanyl. Strong fentanyl overdoses sometimes need a second dose two to three minutes after the first. Always call 911."}},
       {"@type":"Question","name":"Can I give naloxone to someone who isn't overdosing?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is safe. Naloxone only affects opioids. If the person is not overdosing on opioids, it will not hurt them. It simply will not do anything."}},
       {"@type":"Question","name":"How long does naloxone last?","acceptedAnswer":{"@type":"Answer","text":"About 30 to 90 minutes. Long-acting opioids can outlast a single dose, which is why you always call 911 after giving it."}}
@@ -621,7 +624,7 @@ p  { margin: 0 0 1em; }
       <a href="#faq">FAQ</a>
       <a href="/es/" lang="es" hreflang="es">Español</a>
     </nav>
-    <a class="nav-emergency" href="#how-to-use">Overdose? 4 steps</a>
+    <a class="nav-emergency" href="#how-to-use">Overdose? 5 steps</a>
   </div>
 </header>
 
@@ -761,38 +764,45 @@ p  { margin: 0 0 1em; }
   <section class="band band-mint" id="how-to-use" aria-labelledby="howto-h">
     <div class="wrap narrow">
       <p class="eyebrow eyebrow-ink">If someone is overdosing right now</p>
-      <h2 id="howto-h">Four calm steps.</h2>
+      <h2 id="howto-h">Five calm steps.</h2>
       <ol class="steps">
         <li>
           <span class="step-n">1</span>
           <div>
-            <h3>Call 911.</h3>
-            <p>Say "I think this is an opioid overdose." Stay on the line. Every state has a Good Samaritan law that can protect you for calling. The details vary, and you can see yours above.</p>
+            <h3>Try to wake them.</h3>
+            <p>Shout their name and shake them gently. If they don't respond, rub your knuckles hard on the middle of their chest. Signs of an overdose: they won't wake up, their breathing is slow, shallow or stopped, they are gurgling or snoring, their lips or nails look blue, gray or pale, or their pupils are tiny. If you aren't sure, treat it as an overdose.</p>
           </div>
         </li>
         <li>
           <span class="step-n">2</span>
           <div>
-            <h3>Give one spray of naloxone in one nostril.</h3>
-            <p>Tilt their head back. Insert the nozzle. Press the plunger all the way down. That is the full dose. Do not prime it first.</p>
+            <h3>Call 911 and put it on speaker.</h3>
+            <p>Say "Someone won't wake up and isn't breathing right. I think it's an overdose." Give the exact location. If naloxone is already in your hand, spray first, then call right away. Good Samaritan laws can protect people who call, but the rules depend on your state.</p>
           </div>
         </li>
         <li>
           <span class="step-n">3</span>
           <div>
-            <h3>If no response in 2–3 minutes, give another spray.</h3>
-            <p>Use the other nostril. Fentanyl overdoses often need two doses. It's safe to give more.</p>
+            <h3>Spray naloxone into one nostril.</h3>
+            <p>Give one dose now if you haven't already. Don't test the spray first. Put the nozzle into either nostril and press the plunger firmly. Each device is one dose. Go straight to step 4 while it starts to work. If they haven't woken up or aren't breathing normally 2 to 3 minutes after that dose, use a new device. Repeat every 2 to 3 minutes. It is safe to give more. If you have injectable naloxone, inject it into the thigh muscle and follow the same timing.</p>
           </div>
         </li>
         <li>
           <span class="step-n">4</span>
           <div>
-            <h3>Lay them on their side and wait with them.</h3>
-            <p>This is the recovery position. It keeps their airway clear. Stay until paramedics arrive.</p>
+            <h3>Help them breathe right away.</h3>
+            <p>Don't wait for the naloxone to work. Lay them on their back. If they aren't breathing or are only gasping, start CPR: push hard and fast in the middle of their chest, and add breaths if you know how. The 911 dispatcher can talk you through it. If they are breathing, but slowly, give rescue breaths. Check that their mouth is clear, tilt their head back, lift their chin, pinch their nose and seal your mouth over theirs. Give 2 breaths, then 1 breath every 5 seconds. Their chest should rise. Keep going until they are breathing normally or help arrives.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n">5</span>
+          <div>
+            <h3>Roll them onto their side and stay.</h3>
+            <p>Do this once they are breathing normally on their own, or if you have to step away. Bend their top knee and turn their face to the side. Stay even if they wake up. Naloxone wears off in 30 to 90 minutes, and some opioids last longer, so the overdose can come back. If they get very sleepy or their breathing slows again, give another dose and go back to step 4.</p>
           </div>
         </li>
       </ol>
-      <p class="band-footnote">Naloxone cannot hurt someone who isn't on opioids. If you are unsure, give it anyway.</p>
+      <p class="band-footnote">Naloxone won't harm someone who hasn't taken opioids. If you're unsure, give it. People can wake up sick, shaky or angry. That is withdrawal, and it passes.</p>
       <p class="band-cta"><a class="btn btn-ghost" href="/card/">Print a card to carry &rarr;</a></p>
     </div>
   </section>
@@ -814,9 +824,9 @@ p  { margin: 0 0 1em; }
       <p class="eyebrow">What it costs</p>
       <h2 id="cost-h">Three honest facts about price.</h2>
       <ul class="facts">
-        <li><strong>Free</strong>: almost every state health department and harm-reduction nonprofit will mail you a kit at no charge. Many do not ask for your name.</li>
+        <li><strong>Free</strong>: many harm reduction groups and some health departments give out or mail kits at no charge. What you can get, and whether you have to qualify, depends on your state.</li>
         <li><strong>$0 with Medicaid</strong>: every state's Medicaid program covers naloxone, usually with no copay.</li>
-        <li><strong>$45-65 over the counter</strong>: the pharmacy price without insurance. It is the most expensive way to get it.</li>
+        <li><strong>About $35 to $50 over the counter</strong>: the usual pharmacy price for a two-dose box without insurance. Prices vary by store.</li>
       </ul>
     </div>
   </section>
@@ -833,7 +843,7 @@ p  { margin: 0 0 1em; }
         </details>
         <details>
           <summary>Will I get arrested if I call 911?</summary>
-          <p>Almost certainly not. All 50 states now have a Good Samaritan overdose law that shields people who call for help. Wyoming was the last to pass one, in 2025. How much they protect varies (some cover only the caller, or only small amounts), so select your state above to see exactly what's protected.</p>
+          <p>It depends on your state, so we can't promise you won't be. Every state has an overdose Good Samaritan law, but they don't all protect the same people or stop the same things. About half clearly protect you from arrest. Others only help after that, with charges or in court. In Indiana, you are covered only if you also give naloxone. In some states, including Alabama, Indiana, Oklahoma and Wisconsin, the law covers the person who helps but not the person who overdosed. Pick your state to see what it covers. Call anyway: without help, an overdose can kill.</p>
         </details>
         <details>
           <summary>Does it work on fentanyl?</summary>
@@ -849,7 +859,7 @@ p  { margin: 0 0 1em; }
         </details>
         <details>
           <summary>I don't use opioids. Should I carry it?</summary>
-          <p>Yes, if you can. Most overdoses happen in front of someone who isn't using. Keep one kit at home and one in your bag. Teach the people you live with.</p>
+          <p>Yes, if you can. Naloxone only works if someone is there to give it. In about three out of four U.S. overdose deaths studied from 2022 to 2024, there was no sign of a witness nearby. Keep one kit at home and one in your bag. Teach the people you live with.</p>
         </details>
       </div>
     </div>
@@ -988,7 +998,7 @@ p  { margin: 0 0 1em; }
   </article>
 </template>
 
-<script src="/data.js?v=9d6617dbd8" defer></script>
+<script src="/data.js?v=31c6be583f" defer></script>
 <script src="/app.js?v=d9c763d9f4" defer></script>
 <script src="/sw-register.js" defer></script>
 
