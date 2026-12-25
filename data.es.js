@@ -170,7 +170,7 @@ window.NALOXONE_ES = {
   },
   "VA": {
     "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "HB 2117 (2025): quienes llaman o ayudan de buena fe no pueden ser arrestados ni enjuiciados por posesión para uso personal, ni encarcelados por una violación relacionada de su libertad condicional (probation o parole). No cubre distribución, posesión por una persona con condena por delito grave (felon-in-possession), ni órdenes de arresto pendientes.",
+    "gs_scope": "Quien llama de buena fe, la persona con la sobredosis y quien da cuidados mientras otra persona busca ayuda no pueden ser arrestados ni enjuiciados por posesión, parafernalia o embriaguez en público que se descubran por eso. Debes quedarte hasta que responda la policía e identificarte ante el agente. Tampoco se puede revocar por eso la fianza ni la libertad condicional (probation o parole). No aplica durante un registro o arresto legal, ni a delitos que la ley no menciona, como la distribución.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente estatal.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
@@ -184,9 +184,9 @@ window.NALOXONE_ES = {
     "pharmacy_mechanism": "Los farmacéuticos certificados pueden recetarla.",
     "medicaid_notes": "Cubierta (HUSKY).",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Ve a cualquier farmacia (sin receta), a la Connecticut Harm Reduction Alliance, o pide un kit gratis a tu organización regional de salud conductual (RBHAO).",
+    "how": "Gratis en un sitio de la lista de LiveLOUD, en la Connecticut Harm Reduction Alliance o con tu organización regional de salud conductual (RBHAO). También sin receta en la mayoría de las farmacias.",
     "barriers": "Usa el mapa del DCP (Departamento de Protección al Consumidor) para encontrar farmacéuticos certificados.",
-    "community_services": ["Naloxona gratis y servicios de jeringas en Hartford y New Haven, más alcance móvil"]
+    "community_services": ["Lista de lugares en todo Connecticut que dan naloxona gratis; llama antes para confirmar el horario y si tienen", "Naloxona gratis y servicios de jeringas en Hartford y New Haven, más alcance móvil", "Naloxona gratis y capacitación, por región"]
   },
   "MD": {
     "naloxone_legal_status": "Orden permanente estatal",
@@ -290,13 +290,13 @@ window.NALOXONE_ES = {
   },
   "MN": {
     "naloxone_legal_status": "Protocolo estatal",
-    "gs_scope": "Steve's Law: protege a quien llama y a la persona con la sobredosis de cargos por posesión o por compartir drogas. Para tener esta protección, quien llama debe dar su nombre, quedarse en el lugar y cooperar con el personal de emergencia.",
+    "gs_scope": "Steve's Law: protege a quien llama de ciertos cargos por poseer, compartir o usar drogas, y a la persona con la sobredosis de ciertos cargos por posesión y parafernalia. Quien llama debe dar su nombre y datos de contacto, quedarse hasta que llegue la ayuda y cooperar. La persona con la sobredosis no tiene que cumplir esas condiciones. No cubre otros delitos.",
     "pharmacy_mechanism": "Los farmacéuticos la entregan bajo el protocolo.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
-    "how": "Búscala con el Naloxone Finder Tool o consíguela en la farmacia.",
+    "how": "Busca un lugar cerca de ti en https://knowthedangers.com/naloxone-finder/ o pídela en una farmacia.",
     "barriers": "En el norte rural cuesta más conseguirla; usa el pedido por correo.",
-    "community_services": ["Kits gratis en Duluth", "Alcance culturalmente específico"]
+    "community_services": ["Mapa con apoyo estatal de lugares donde conseguir naloxona, muchos de ellos gratis", "Kits gratis en Duluth", "Alcance culturalmente específico"]
   },
   "SC": {
     "naloxone_legal_status": "Protocolo conjunto",
@@ -346,11 +346,11 @@ window.NALOXONE_ES = {
     "typical_cost": "Sin receta, alrededor de $45 a $65",
     "how": "Lo más rápido: ve a una farmacia (orden permanente o sin receta) o al Jefferson County Health Dept.",
     "barriers": "El acceso en zonas rurales es limitado, y el costo puede ser un problema si no tienes seguro. Usa los programas por correo.",
-    "community_services": ["Kits de naloxona y tiras reactivas de fentanilo gratis", "Naloxona gratis por correo después de una breve capacitación en línea; coordinación estatal", "Kits de naloxona gratis en un quiosco al que puedes llegar sin cita, sin necesidad de identificación ni receta"]
+    "community_services": ["Kits de naloxona y tiras reactivas de fentanilo gratis", "Naloxona gratis por correo después de una breve capacitación en línea; coordinación estatal", "Kits de naloxona gratis en un quiosco al que puedes llegar sin cita, sin necesidad de identificación ni receta (3060 Mobile Highway, Montgomery)", "Kits de naloxona gratis en un quiosco al que puedes llegar sin cita, sin necesidad de identificación ni receta (6501 US Highway 231, Wetumpka)"]
   },
   "AK": {
     "naloxone_legal_status": "Prescripción independiente del farmacéutico",
-    "gs_scope": "Protege a quien llama y a la persona con la sobredosis del enjuiciamiento por posesión simple de drogas, pero solo si quien llama se queda en el lugar y coopera, lo que incluye mostrar su identificación. No cubre otros cargos.",
+    "gs_scope": "Quien llama de buena fe está protegido de ciertos cargos por drogas si se queda hasta que llegue la ayuda y coopera, lo que incluye identificarse. La persona con la sobredosis que busca ayuda médica también está protegida, sin esas condiciones. Solo cubre los delitos de drogas que menciona la ley.",
     "pharmacy_mechanism": "Los farmacéuticos pueden recetarla por su propia cuenta.",
     "medicaid_notes": "Medicaid la cubre. El copago para adultos es de $0.50 si el medicamento cuesta $50 o menos, y de $3.50 si cuesta más; los niños no pagan copago.",
     "typical_cost": "Sin receta, alrededor de $45 a $65",
@@ -390,7 +390,7 @@ window.NALOXONE_ES = {
   },
   "IA": {
     "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "Inmunidad de un solo uso para quien reporta y también para la persona con la sobredosis. Debes llamar primero, dar tu nombre y quedarte en el lugar.",
+    "gs_scope": "Protege a la primera persona que reporta y a la persona con la sobredosis de cargos por posesión, parafernalia y compartir drogas sin fines de lucro, si las pruebas se hallaron por la llamada. Quien reporta debe dar su nombre y datos de contacto, quedarse y cooperar. Cada persona puede usarla una sola vez. No cubre otros delitos.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente estatal.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
@@ -450,7 +450,7 @@ window.NALOXONE_ES = {
   },
   "MT": {
     "naloxone_legal_status": "Orden permanente estatal",
-    "gs_scope": "Protege tanto a quien llama como a la persona con la sobredosis de cargos por posesión y parafernalia cuando la evidencia surgió de la sobredosis o de la llamada de ayuda. No cubre la distribución ni otros delitos.",
+    "gs_scope": "Protege a quien llama de buena fe y a la persona con la sobredosis de cargos por posesión y parafernalia cuando la evidencia surgió de la sobredosis o de la llamada de ayuda. Tampoco se puede revocar por eso la libertad condicional (probation o parole) ni la libertad antes del juicio. No cubre la distribución ni otros delitos.",
     "pharmacy_mechanism": "Las farmacias la entregan bajo la orden permanente estatal.",
     "medicaid_notes": "Cubierta por Medicaid.",
     "typical_cost": "Sin receta, alrededor de $45",
