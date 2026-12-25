@@ -554,6 +554,11 @@ window.NALOXONE_ES_LABELS = {
   "neighborsBody": "El acceso y las leyes cambian al cruzar la línea estatal. Si vives cerca de uno de estos, revísalo también.",
   "sourcesSummary": "Fuentes y cómo se verificó",
   "shareLabel": "Copiar el enlace de este estado",
+  "costs": {
+    "Free": "Gratis",
+    "Free (injectable or expired Narcan)": "Gratis (inyectable o Narcan caducado)",
+    "$17.50 per twin-pack + shipping": "$17.50 por paquete doble más envío"
+  },
   "howToUse": "Cómo usarla →",
   "howToUseHref": "/es/#pasos",
   "visitWebsite": "Visitar el sitio ↗",

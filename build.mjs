@@ -259,7 +259,7 @@ function orgItemHTML(org, L = EN_LABELS) {
   if (org.phone)   contact.push(`<a href="tel:${esc(org.phone.replace(/[^0-9+]/g,''))}">${esc(org.phone)}</a>`);
   if (org.email)   contact.push(`<a href="mailto:${esc(org.email)}">${esc(org.email)}</a>`);
   if (contact.length) parts.push(`<span class="contact">${contact.join('')}</span>`);
-  const cost = org.cost ? `<span class="cost-tag">${esc(org.cost)}</span>` : '';
+  const cost = org.cost ? `<span class="cost-tag">${esc(L.costs?.[org.cost] || org.cost)}</span>` : '';
   return `<li class="org-item"><div style="flex:1;min-width:0;">${parts.join('')}</div>${cost}</li>`;
 }
 
